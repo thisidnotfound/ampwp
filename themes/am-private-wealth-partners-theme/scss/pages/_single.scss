@@ -1,0 +1,682 @@
+.single, .page-template-hti-conference-survey {
+
+
+
+    .post-content {
+
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+
+        @media (min-width: 768px) {
+
+            flex: 0 0 calc(100% - 216px);
+            width: calc(100% - 216px);
+            max-width: calc(100% - 216px);
+            max-width: 1116px;
+            padding-right: $l-pad;
+        }
+
+        p {
+            margin: 0 0 1em;
+        }
+
+        a {
+            color: $light-blue;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .sidebar {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+
+        @media (min-width: 768px) {
+
+            flex: 0 0 216px;
+            width: 216px;
+            max-width: 216px;
+        }
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 1.5em;
+
+        th, td {
+            border: 1px solid white;
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: $white;
+            color: $dark-blue;
+        }
+    }
+
+    &.layout {
+        &--dark {
+            background-color: $dark-blue;
+            color: $white;
+        }
+    }
+
+    .quote {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='129.191' height='105.195' viewBox='0 0 129.191 105.195'%3E%3Cdefs%3E%3CclipPath id='clip-path'%3E%3Crect id='Rectangle_5595' data-name='Rectangle 5595' width='129.191' height='105.195' fill='%234f8abe'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg id='Group_13941' data-name='Group 13941' transform='translate(0 0)' opacity='0.282'%3E%3Cg id='Group_13940' data-name='Group 13940' transform='translate(0 0)' clip-path='url(%23clip-path)'%3E%3Cpath id='Path_8471' data-name='Path 8471' d='M11.589,38.111Q23.176,23.183,52.373,3.789L59.061,0l4.233,7.356Q48.361,18.052,41.23,25.185,28.97,37.444,28.972,47.024a15.7,15.7,0,0,0,1.117,5.908,14.005,14.005,0,0,0,3.119,4.79l4.233,4.237a65.309,65.309,0,0,1,9.584,11.032A21.545,21.545,0,0,1,43.9,98.732Q37.887,105.2,26.3,105.193q-11.145,0-18.719-8.916T0,73.548q0-20.5,11.589-35.436' transform='translate(0 0.003)' fill='%234f8abe'/%3E%3Cpath id='Path_8472' data-name='Path 8472' d='M42.616,27.638Q49.523,20.062,73.6,3.791L80.5,0l4.233,7.356Q68.913,18.724,62.23,25.41,50.416,37.224,50.418,47.249a18.556,18.556,0,0,0,.78,5.462,12.205,12.205,0,0,0,3.231,5.013l4.237,4.233q7.357,7.357,9.918,11.367T71.145,83.8q0,10.254-6.91,15.826a25.792,25.792,0,0,1-16.714,5.57,23.024,23.024,0,0,1-18.945-9.361,34.985,34.985,0,0,1-7.353-22.287q0-23.841,21.393-45.909' transform='translate(44.454 0.001)' fill='%234f8abe'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A");
+        background-repeat: no-repeat;
+        background-size: auto;
+        background-position: 0 0;
+        padding: 70px 0 0 20px;
+        margin: 70px auto;
+        max-width: 768px;
+
+        p {
+            font-size: 37px;
+            line-height: 45px;
+            font-style: italic;
+            margin: 0;
+            padding: 0;
+            margin-bottom: 50px;
+            font-style: italic;
+            position: relative;
+
+            &::before {
+                content: '';
+                position: absolute;
+                top: 10px;
+                left: -40px;
+                background-color: #fff;
+                height: 100px;
+                width: 1px;
+            }
+        }
+
+        cite {
+            font-size: 18px;
+            line-height: 26px;
+            color: $light-blue;
+            text-transform: uppercase;
+            letter-spacing: .15rem;
+            font-style: normal;
+            font-weight: bold;
+        }
+
+        .title {
+            font-size: 15px;
+            line-height: 26px;
+            // text-transform: uppercase;
+            font-style: italic;
+
+        }
+    }
+
+    .figure-header {
+        margin: 50px 0;
+        font-size: 20px;
+        text-transform: uppercase;
+        letter-spacing: .1rem;
+    }
+
+    &.layout--light {
+
+        .hero {
+            padding-top: 0;
+            height: 100vh;
+            min-height: auto;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='565' height='712' viewBox='0 0 565 712'%3E%3Cdefs%3E%3CclipPath id='clip-path'%3E%3Crect id='Rectangle_6422' data-name='Rectangle 6422' width='565' height='712' transform='translate(0 76)' fill='%23fff'/%3E%3C/clipPath%3E%3ClinearGradient id='linear-gradient' x1='2.354' y1='1062.996' x2='4.566' y2='1625.494' gradientUnits='objectBoundingBox'%3E%3Cstop offset='0' stop-color='%237a9bc4'/%3E%3Cstop offset='0' stop-color='%2335517d'/%3E%3Cstop offset='0.261' stop-color='%23cbd6e8'/%3E%3Cstop offset='0.448' stop-color='%23dee6f5'/%3E%3Cstop offset='0.557' stop-color='%23bacdea'/%3E%3Cstop offset='0.64' stop-color='%23b6cae8'/%3E%3Cstop offset='0.7' stop-color='%23aac3e5'/%3E%3Cstop offset='0.8' stop-color='%237aa5d8'/%3E%3Cstop offset='1' stop-color='%23174d6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg id='Mask_Group_64' data-name='Mask Group 64' transform='translate(0 -76)' clip-path='url(%23clip-path)'%3E%3Cg id='Left_Vector_Overlay' data-name='Left Vector Overlay' transform='matrix(-0.602, -0.799, 0.799, -0.602, -331.998, 1286.941)' opacity='0.473'%3E%3Crect id='Rectangle_33' data-name='Rectangle 33' width='700.857' height='1.217' transform='translate(134.653 138.551)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_34' data-name='Rectangle 34' width='499.482' height='1.217' transform='translate(166.289 235.892)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_35' data-name='Rectangle 35' width='728.843' height='1.217' transform='translate(108.493 330.191)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_36' data-name='Rectangle 36' width='357.121' height='1.217' transform='matrix(1, -0.005, 0.005, 1, 308.35, 520.752)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_37' data-name='Rectangle 37' width='143.578' height='1.217' transform='translate(379.223 615.523)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_38' data-name='Rectangle 38' width='427.693' height='1.217' transform='translate(306.826 711.648)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_39' data-name='Rectangle 39' width='503.133' height='1.217' transform='translate(165.072 806.555)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_40' data-name='Rectangle 40' width='357.121' height='1.217' transform='translate(308.042 900.855)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_41' data-name='Rectangle 41' width='1.217' height='306.625' transform='translate(593.501 45.679) rotate(-36.8)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_42' data-name='Rectangle 42' width='1.217' height='535.377' transform='translate(521.882 141.367) rotate(-36.8)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_43' data-name='Rectangle 43' width='1.217' height='535.377' transform='translate(450.893 140.811) rotate(-36.8)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_44' data-name='Rectangle 44' width='1.217' height='237.878' transform='translate(450.704 236.331) rotate(-36.8)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_45' data-name='Rectangle 45' width='1.217' height='357.121' transform='translate(307.762 140.631) rotate(-36.8)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_46' data-name='Rectangle 46' width='1.217' height='476.364' transform='translate(378.603 331.168) rotate(-36.8)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_47' data-name='Rectangle 47' width='1.217' height='537.202' transform='translate(415.132 475.266) rotate(-36.8)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_48' data-name='Rectangle 48' width='1.217' height='594.999' transform='translate(307.552 425.744) rotate(-36.9)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_49' data-name='Rectangle 49' width='1.217' height='476.364' transform='translate(307.851 521.363) rotate(-36.9)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_50' data-name='Rectangle 50' width='1.217' height='297.499' transform='translate(308.199 711.864) rotate(-36.9)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_51' data-name='Rectangle 51' width='1.217' height='178.256' transform='translate(307.173 808.231) rotate(-36.8)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_52' data-name='Rectangle 52' width='1.217' height='237.878' transform='translate(235.716 808.053) rotate(-36.8)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_53' data-name='Rectangle 53' width='1.217' height='63.88' transform='translate(164.373 807.328) rotate(-37.3)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_54' data-name='Rectangle 54' width='162.438' height='1.217' transform='translate(116.654 204.531) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_55' data-name='Rectangle 55' width='197.116' height='1.217' transform='translate(200.391 187.835) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_56' data-name='Rectangle 56' width='360.163' height='1.217' transform='translate(142.883 359.604) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_57' data-name='Rectangle 57' width='237.269' height='1.217' transform='translate(236.351 330.053) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_58' data-name='Rectangle 58' width='369.897' height='1.217' transform='translate(228.635 435.52) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_59' data-name='Rectangle 59' width='178.256' height='1.217' transform='translate(307.294 425.514) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_60' data-name='Rectangle 60' width='178.256' height='1.217' transform='translate(307.729 521.058) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_61' data-name='Rectangle 61' width='602.299' height='1.217' transform='translate(378.555 520.747) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_62' data-name='Rectangle 62' width='416.742' height='1.217' transform='translate(450.292 520.595) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_63' data-name='Rectangle 63' width='561.538' height='1.217' transform='translate(521.633 521.108) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_64' data-name='Rectangle 64' width='798.807' height='1.217' transform='translate(308.918 900.163) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_65' data-name='Rectangle 65' width='737.36' height='1.217' transform='translate(379.429 901.902) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_66' data-name='Rectangle 66' width='714.242' height='1.217' transform='translate(379.257 996.218) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_67' data-name='Rectangle 67' width='594.999' height='1.217' transform='translate(486.204 948.669) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_68' data-name='Rectangle 68' width='295.066' height='1.217' transform='translate(666.276 804.209) rotate(-53.2)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A");
+            background-repeat: no-repeat;
+            background-size: auto;
+            background-position: left -120px;
+
+
+
+
+            @media (min-width: $s-tablet) {
+                margin-top: 117px;
+                height: calc(100vh - 500px);
+                
+                min-height: 696px;
+
+            }
+
+            @media (min-width: $s-desktop) {
+                margin-top: 210px;
+                height: calc(100vh - 210px);
+
+            }
+
+            @media (hover:none) {
+                .link.hover-accent-left a::before {
+
+
+                    background-color: #fff;
+
+                    @media (min-width: $bs-lg-breakpoint) {
+
+                        background-color: $dark-blue;
+
+                    }
+                }
+            }
+
+
+            @media (hover:hover) {
+                .link.hover-accent-left a:hover::before {
+
+
+                    background-color: #fff;
+
+                    @media (min-width: $bs-lg-breakpoint) {
+
+                        background-color: $dark-blue;
+
+                    }
+                }
+            }
+        }
+
+        .content>div {
+            flex: 0 1 100%;
+            max-width: 100%;
+            height: 100%;
+            align-items: center;
+            display: flex;
+            /* flex-direction: column; */
+            flex-wrap: wrap;
+        }
+
+        .hero .hero-body {
+            flex: 0 1 100% !important;
+            margin: 0;
+
+            h4 {
+                margin-bottom: 10px;
+                font-size: 22px;
+                color: #fff;
+
+                @media (min-width: $bs-lg-breakpoint) {
+                    color: $dark-blue;
+
+                }
+            }
+        }
+
+        .hero h1 {
+            color: #fff !important;
+            margin-bottom: 0 !important;
+
+            @media (min-width: 991px) {
+                color: $dark-blue !important;
+
+            }
+
+
+        }
+
+        .hero-footer {
+            height: auto;
+        }
+
+        .post-meta * {
+            color: #fff !important;
+
+            @media (min-width: 991px) {
+                color: $dark-blue !important;
+
+            }
+        }
+
+
+        blockquote {
+            background-position: center top;
+
+            p {
+                text-align: center;
+
+                &::before {
+                    display: none;
+                }
+            }
+
+            .quote-footer {
+                text-align: center;
+            }
+
+            cite,
+            .title {
+                text-align: center;
+            }
+        }
+
+        #back-to-top {
+            color: $dark-blue;
+
+            margin-bottom: $l-pad;
+
+            &::after {
+                background-color: $light-blue;
+            }
+
+        }
+
+    }
+
+    .post-footer {
+        margin-top: $m-pad;
+    }
+}
+
+.page-template-hti-conference-survey {
+    
+    .hero {
+        margin-bottom: 0 !important;
+
+        &::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(255, 255, 255, 0.6);
+                z-index: 2;
+            }
+    }
+    
+
+    header .upper {
+        margin-right: auto;
+        margin-left: auto;
+
+        .logo {
+                margin: 0 auto;
+        }
+    }
+
+    .gform_fields {
+        margin: 0;
+    }
+
+    .upper-fields {
+        width: 100%;
+
+        #field_3_9 {
+            text-align: center;
+        }
+
+        fieldset {
+            flex: 0 1 100%;
+            max-width: 100%;
+
+            legend {
+                display: none;
+            }
+        }
+
+        .gfield_checkbox {
+            display: flex;
+            flex-wrap: wrap;
+            // margin: 0 -20px;
+            
+        }
+
+        .gchoice {
+            flex: 0 1 50%;
+            max-width: 50%;
+            @media screen and (min-width: $s-tablet) {
+                
+                flex: 0 1 25%;
+                max-width: 25%;
+            }
+
+            @media screen and (min-width: $l-tablet) {
+                flex: 0 1 20%;
+                max-width: 20%;
+            }
+            // padding: 20px;
+
+            
+
+            label {
+                text-transform: initial;
+                color: #0C294C;
+                font-size: 22px;
+                line-height: 1.2;
+                // padding-right: 50px;
+                max-width: 80%;
+                display: block;
+
+                span {
+                    display: block;
+                    font-size: 16px;
+                    font-weight: 400;
+                    display: block;
+                    margin-top: 5px;
+                    // padding-right: 50px;
+                }
+            }
+        }
+
+        .gfield_checkbox .gchoice {
+            position: relative;
+            list-style: none;
+            margin-bottom: 10px;
+            padding-top: 70px;
+            margin-top: 50px;
+
+            &::before {
+                content: '';
+                position: absolute;
+                top: 50px;
+                left: 0;
+                width: 50px;
+                height: 5px;
+                background-color: #CFBB8D;
+            }
+        }
+
+        /* Hide default checkbox */
+        .gfield_checkbox input[type="checkbox"] {
+            position: absolute;
+            top: 6px;
+            left: 4px;
+            z-index: 2;
+            width: auto;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        /* Create custom checkbox box */
+        .gfield_checkbox label {
+            //   position: relative;
+            // padding-left: 28px;
+            cursor: pointer;
+            font-size: 16px;
+            color: #333;
+        }
+
+        /* The box */
+        .gfield_checkbox label::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 2px;
+            width: 21px;
+            height: 21px;
+            border: 2px solid #0C294C;
+            border-radius: 0;
+            //   background: #fff;
+            transition: all 0.2s ease;
+        }
+
+        /* Checked state */
+        .gfield_checkbox input[type="checkbox"]:checked + label::before {
+            background-color: #0C294C;
+            border-color: #0C294C;
+        }
+
+        /* Checkmark */
+        .gfield_checkbox input[type="checkbox"]:checked + label::after {
+            content: "";
+            position: absolute;
+            left: 8px;
+            top: 6px;
+            width: 5px;
+            height: 10px;
+            border: solid white;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+    }
+
+    .lower-fields {
+        width: 100%;
+        background: url(../images/hti-survey/lower-bg.png) no-repeat center right;
+        background-size: cover;
+        padding-bottom: 200px;
+
+        #field_3_3 {
+            margin: 0 0 50px;
+
+            h2 {
+                margin: 0;
+            }
+
+            p {
+                font-size: 14px;
+                margin: 0;
+            }
+        }
+
+        > div {
+            
+
+            > div {
+                display: flex;
+                flex-wrap: wrap;
+                max-width: 100%;
+            width: 100%;
+            @media screen and (min-width: $s-tablet) {
+                max-width: 100%;
+                width: 65%;
+            }
+            
+
+                .gfield {
+                    flex: 0 1 100%;
+                    max-width: 100%;
+                    @media screen and (min-width: $s-tablet) {
+                            padding: 0 25px;
+                    }
+
+                    &#field_3_10, &#field_3_11 {
+                        @media screen and (min-width: $s-tablet) {
+                            flex: 0 1 50%;
+                            max-width: 50%;
+                        }
+                    }
+
+                    // @media screen and (min-width: $s-tablet) {
+                    //     flex: 0 1 50%;
+                    //     max-width: 50%;
+
+                    //     &:nth-child(odd) {
+                    //         padding-right: 20px;
+                    //     }
+
+                    //     &:nth-child(even) {
+                    //         padding-left: 20px;
+                    //     }
+                    // }
+                }
+            }
+        }
+
+        input {
+            background-color: transparent !important;
+        }
+
+        legend {
+            display: none;
+        }
+        .gfield_checkbox {
+            margin-top: 25px;
+        }
+        
+        .gchoice {
+            position: relative;
+        }
+        /* Hide the native checkbox */
+        .gfield_checkbox input[type="checkbox"] {
+            position: absolute;
+            top: 9px;
+            left: 4px;
+            z-index: 2;
+            width: auto;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        /* Style the label */
+        .gfield_checkbox .gchoice label {
+            position: relative;
+            padding-left: 30px; /* space for custom checkbox */
+            cursor: pointer;
+            display: inline-block;
+            line-height: 20px;
+            font-weight: normal;
+            color: #333;
+            font-weight: 700;
+        }
+
+        /* Create custom checkbox box */
+        .gfield_checkbox .gchoice label::before {
+        content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 21px;
+            height: 21px;
+            border: 2px solid #0C294C;
+            border-radius: 0;
+            background: transparent;
+            transition: all 0.2s ease;
+        }
+
+        /* Checked state */
+        .gfield_checkbox input[type="checkbox"]:checked + label::before {
+            background: #0C294C;
+            border-color: #0C294C;
+        }
+
+        /* Checkmark */
+        .gfield_checkbox input[type="checkbox"]:checked + label::after {
+        content: "";
+            position: absolute;
+            left: 8px;
+            top: 3px;
+            width: 6px;
+            height: 12px;
+            border: solid #fff;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+
+    }
+
+    .gform-footer {
+        position: absolute;
+        bottom: 100px;
+        left: 0;
+        right: 0;
+        z-index: 3;
+        text-align: center;
+        max-width: 100%;
+        width: 100%;
+        @media screen and (min-width: $s-tablet) {
+            max-width: 100%;
+            width: 61%;
+            text-align: right;
+        }
+    }
+
+    form {
+        position: relative;
+    }
+
+    .gform_submission_error { 
+        color: red;
+        text-align: center;
+        font-size: 30px;
+        transform: translateY(60px);
+        padding: 0 $s-pad;
+    }
+
+
+    .gfield_validation_message {
+        color: red;
+        font-size: 16px;
+        margin-top: 10px;
+    }
+
+    
+    .gform_confirmation_wrapper {
+        @extend .content-module;
+        > div {
+            max-width: 800px;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            position: relative;
+            font-size: 24px;
+            padding: 10px 0px 10px;
+            z-index: 2;
+            cursor: pointer;
+            transition: .15s linear;
+            color: $dark-blue;
+
+            >span {
+                display: inline-block;
+                transform: translateY(0px);
+                transition: .15s linear;
+            }
+
+            &:after {
+                content: '';
+                display: block;
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                height: 1px;
+                width: 100%;
+                background-color: $dark-blue;
+                transition: .15s ease-out;
+            }
+
+            &:hover {
+                padding: 10px 30px 10px;
+
+                >span {
+                    transform: translateY(-10px);
+                }
+
+                &:after {
+                    width: 100%;
+                }
+            }
+
+            &.hover-animate-up-none {
+                &:hover {
+                    span {
+                        transform: translateY(0px);
+                    }
+                }
+            }
+        }
+    }
+
+    .gform_confirmation_message {
+        text-align: center;
+        font-size: 30px;
+    }
+
+    #field_3_12 {
+        text-align: left;
+    }
+    
+}
+
+/* Hover effect */
+// .gform_wrapper .gfield_checkbox label:hover::before {
+//   border-color: #888;
+// }
+// }

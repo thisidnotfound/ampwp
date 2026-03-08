@@ -1,0 +1,59 @@
+.sidebar-social {
+    .share-title {
+        font-size: 17px;
+        line-height: 27px;
+        letter-spacing: .2rem;
+        text-transform: uppercase;
+        margin: 0 0 1rem;
+
+    }
+
+    a:not(:last-child) {
+        margin-right: 1rem;
+    }
+
+    a {
+        svg path {
+            transition: all .15s ease;
+        }
+
+    }
+
+    @media (hover:hover) {
+        a {
+            &:hover {
+                svg path {
+                    fill: $light-blue;
+                }
+            }
+        }
+
+    }
+}
+
+.layout--light {
+    .sidebar-social {
+
+
+        a {
+            svg path {
+                fill: $dark-blue;
+
+                transition: all .15s ease;
+            }
+
+        }
+
+        @media (hover:hover) {
+            a {
+                &:hover {
+                    svg path {
+                        fill: $light-blue;
+                    }
+                }
+            }
+
+        }
+    }
+
+}

@@ -1,0 +1,77 @@
+/* ----------------------------------------------------------------------------------
+
+NS CSS
+
+---------------------------------------------------------------------------------- */
+
+// - Theme.scss should compile and generate to: /css/theme.css
+// - Styles.css will contain no actual styles.
+// - HOWEVER, if after site develpment has completed, styles need to be added quickly without SASS, then should then be added to style.css, and only there.
+
+// Vendor Styles
+@import "vendors/normalize";
+@import "vendors/boilerplate";
+
+// Setup Styles
+@import "setup/variables";
+@import "setup/base";
+@import "setup/alm";
+@import "setup/reusable-classes";
+
+// Base Styles
+@import "base/header";
+@import "base/footer";
+@import "base/grid";
+
+
+// Modules Styles
+// @import "modules/hero-featured-image";
+@import "modules/bio-cards";
+@import "modules/contact-form";
+@import "modules/content-image-single-row";
+@import "modules/content-row-multi-row";
+@import "modules/cards-page-links";
+@import "modules/featured-insights";
+@import "modules/hero";
+@import "modules/hero-carousel";
+
+// Component Styles
+// @import "components/pagination";
+@import "components/card-simple";
+@import "components/sidebar-news";
+@import "components/sidebar-social";
+
+// Plugins Styles
+// @import "plugins/ns-gravity-form"; // Turn on for custom styles
+// @import "plugins/ns-slick"; // Turn on for custom styles
+// @import "plugins/ns-slick-lightbox"; // Turn on for custom styles
+
+// Page/Template Styles
+// @import "pages/404";
+@import "pages/contact";
+@import "pages/email-signature";
+@import "pages/news-insights";
+@import "pages/single";
+@import "pages/page";
+@import "pages/404";
+@import "pages/trust-estate-foundation";
+
+
+
+@import "jim-stuff/_wwa-animations";
+@import "jim-stuff/_am-diff-animations";
+@import "jim-stuff/_hero-animations";
+@import "jim-stuff/_our-process-animations";
+@import "jim-stuff/why-ampwp-animations";
+
+#ot-sdk-btn-floating {
+    display: none;
+}
+
+.page-template-hti-conference-survey.layout--light { 
+    .hero {
+        h1, p {
+            color: $dark-blue !important;
+        }
+    }
+}

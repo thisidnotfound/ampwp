@@ -1,0 +1,375 @@
+.bio-cards {
+
+    h5 {
+        font-style: italic;
+        font-weight: 700;
+        font-size: 28px;
+        margin-bottom: 0;
+        text-align: center;
+        color: $dark-blue;
+
+        &.top-show {
+            display: block;
+            margin-bottom: 25px;
+
+            @media screen and (min-width: $s-tablet) {
+                display: none;
+            }
+        }
+
+        &.bottom-show {
+            display: none;
+
+            @media screen and (min-width: $s-tablet) {
+                margin-top: 25px;
+                display: block;
+            }
+        }
+    }
+
+    .cards {
+        display: flex;
+        flex-wrap: wrap;
+        margin-top: 60px;
+
+        @media screen and (min-width: 568px) {
+            margin: 0 -12.5px;
+        }
+    }
+
+    .card {
+        flex: 0 1 100%;
+        max-width: 100%;
+        min-height: 152px;
+        cursor: pointer;
+        opacity: 1.0;
+        transition: all .3s ease;
+        margin-top: 25px;
+
+        @media screen and (min-width: 568px) {
+            flex: 0 1 50%;
+            max-width: 50%;
+            padding: 12.5px;
+            margin-top: 0
+        }
+
+        @media screen and (min-width: $s-tablet) {
+            flex: 0 1 33.333%;
+            max-width: 33.333%;
+        }
+
+        @media screen and (min-width: $l-tablet) {
+            flex: 0 1 25%;
+            max-width: 25%;
+        }
+
+        @media screen and (min-width: $s-desktop) {
+            flex: 0 1 20%;
+            max-width: 20%;
+        }
+
+        >div {
+            position: relative;
+            aspect-ratio: 400/525;
+
+            >img {
+                visibility: hidden;
+            }
+        }
+
+        &:hover {
+            .title {
+                padding: 20px 20px 30px;
+                background: rgba(79, 138, 190, .8);
+
+                h2 {
+                    margin-bottom: 10px;
+                }
+            }
+
+            .show-modal {
+                opacity: 1;
+            }
+        }
+
+        &.hide {
+            opacity: 0;
+            width: 0;
+            overflow: hidden;
+            flex: 0;
+            width: 0;
+            padding: 0;
+        }
+
+        a {
+            text-decoration: none;
+        }
+    }
+
+    .title {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(12, 41, 76, .8);
+        padding: 20px 20px 0;
+        transition: .15s ease-out;
+
+        h2 {
+            margin: 0;
+            font-size: 25px;
+        }
+    }
+
+    .show-modal {
+        color: $text-two;
+        margin-top: 10px;
+        font-size: 16px;
+        opacity: 0;
+        transition: .15s ease-out;
+        position: relative;
+        padding-bottom: 10px;
+
+        &:after {
+            content: '';
+            display: block;
+            width: 100%;
+            background: #fff;
+            height: 1px;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+        }
+    }
+
+    #search-input {
+        background-color: transparent !important;
+        background-image: url("data:image/svg+xml,%3Csvg id='Group_15340' data-name='Group 15340' xmlns='http://www.w3.org/2000/svg' width='21.255' height='21.25' viewBox='0 0 21.255 21.25'%3E%3Cpath id='Path_8459' data-name='Path 8459' d='M64.429,65.512a1.148,1.148,0,0,1-.76-.313l-6.376-6.375a1.04,1.04,0,0,1,0-1.5,1.06,1.06,0,0,1,1.5,0L65.167,63.7a1.041,1.041,0,0,1,0,1.5A1.052,1.052,0,0,1,64.429,65.512Z' transform='translate(-44.23 -44.262)'/%3E%3Cpath id='Path_8460' data-name='Path 8460' d='M8.5,17A8.5,8.5,0,1,1,17,8.5,8.5,8.5,0,0,1,8.5,17m0-14.875A6.375,6.375,0,1,0,14.875,8.5,6.387,6.387,0,0,0,8.5,2.125'/%3E%3C/svg%3E%0A");
+        background-repeat: no-repeat;
+        background-size: 21.5px 21.5px;
+        background-position: right center;
+        border: none;
+        box-shadow: none !important;
+
+        border: none;
+        box-shadow: none;
+        color: $dark-blue;
+        padding: 1rem 3rem 1rem 1rem;
+
+
+        &::placeholder {
+            color: $dark-blue;
+            opacity: 1.0;
+        }
+
+
+        &:focus-visible {
+            outline: 1px solid $light-blue;
+        }
+
+
+    }
+}
+
+#aNewWealthManagementModel {
+    .cards {
+        margin: 0;
+        justify-content: center;
+    }
+
+
+    .title {
+        padding: 10px 10px 10px !important;
+        margin-bottom: 0;
+    }
+
+    .show-modal {
+        margin-top: 10px;
+        position: absolute;
+    }
+
+    @media (hover:hover) {
+        .bg-wrap {
+            background-attachment: fixed !important;
+        }
+    }
+
+    @media (min-width: 768px) {
+        .card {
+            flex: 0 1 50% !important;
+            max-width: 50% !important;
+            @media screen and (min-width: 1200px) {
+                flex: 0 1 25% !important;
+                max-width: 25% !important;
+            }
+        }
+    }
+
+    .card:hover {
+        .title {
+            padding: 10px 10px 20px !important;
+        }  
+
+        .show-modal {
+            position: relative;
+        }
+    }
+}
+
+
+.has-modal {
+    .bio-modal {
+        display: none;
+        position: fixed !important;
+        top: 0;
+        left: 0;
+        z-index: 100;
+        width: 100%;
+        height: 100%;
+        background: rgba(12, 41, 76, .9);
+        overflow-y: scroll;
+        color: $text-two;
+        padding: $m-pad 30px;
+
+        @media screen and (min-width: $s-tablet) {
+            padding-top: $l-pad;
+            padding-bottom: $l-pad;
+            padding-left: $m-pad;
+            padding-right: $m-pad;
+        }
+
+        @media screen and (min-width: $max-width) {
+            padding-top: $l-pad;
+            padding-bottom: $l-pad;
+            padding-left: $l-pad;
+            padding-right: $l-pad;
+        }
+
+        .social-links {
+            text-align: left;
+            margin-top: 20px;
+
+            @media screen and (min-width: $s-tablet) {
+                text-align: right;
+            }
+        }
+
+        #close-modal {
+            position: absolute;
+            top: 50px;
+            right: 40px;
+            width: 30px;
+
+            @media screen and (min-width: $s-tablet) {
+                top: 100px;
+                width: 45px;
+                right: 50px;
+            }
+
+            @media screen and (min-width: $l-tablet) {
+                right: 0;
+            }
+        }
+
+        .upper {
+            position: fixed !important;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            width: 100% !important;
+
+            >div {
+                margin: 0 auto;
+                max-width: 1015px;
+                width: 100%;
+                position: relative;
+            }
+        }
+
+        .lower {
+            margin: 0 auto;
+            max-width: 1015px;
+            width: 100%;
+            position: relative;
+            padding: 0 45px 50px 0;
+
+            @media screen and (min-width: $s-tablet) {
+                padding: 0 75px 50px 0;
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+            }
+
+            >div {
+                @media screen and (min-width: $s-tablet) {
+                    display: flex;
+                    flex-wrap: wrap;
+                    position: relative;
+                }
+            }
+
+            figure {
+                margin: 0 0 50px;
+                max-width: 300px;
+
+                @media screen and (min-width: $s-tablet) {
+                    flex: 0 1 195px;
+                    max-width: 195px;
+                    margin: 0;
+                    position: fixed;
+                }
+            }
+
+            .content {
+                @media screen and (min-width: $s-tablet) {
+                    flex: 0 1 100%;
+                    max-width: 100%;
+                    padding-left: 235px;
+                }
+
+                @media screen and (min-width: $l-tablet) {
+                    padding-left: 275px;
+                }
+            }
+        }
+
+        h2 {
+            margin-top: 0;
+            font-size: 44px;
+            line-height: 1;
+            position: relative;
+            padding-bottom: 50px;
+
+            @media screen and (min-width: $s-tablet) {
+                font-size: 74px;
+            }
+
+            &:after {
+                content: '';
+                display: block;
+                width: 110px;
+                background: #4F8ABE;
+                height: 3px;
+                position: absolute;
+                bottom: 0;
+                left: 0;
+            }
+        }
+
+        br {
+            @media screen and (max-width: $s-tablet) {
+                display: none;
+            }
+        }
+
+
+        ul {
+            padding-left: 16px;
+        }
+
+        strong,
+        b {
+            font-weight: 700;
+        }
+    }
+}

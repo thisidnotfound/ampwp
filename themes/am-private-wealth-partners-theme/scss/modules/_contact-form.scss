@@ -1,0 +1,190 @@
+.contact-form {
+
+    >div {
+        max-width: 900px;
+
+        >h2 {
+            text-align: center;
+        }
+    }
+}
+
+form {
+
+    label {
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+    }
+
+    input,
+    select {
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #0C294C;
+        font-size: $base-font-size;
+        border-radius: 0;
+
+        padding: 1rem 0;
+
+
+        &:focus-visible {
+            outline: none;
+        }
+    }
+
+    input[type=submit] {
+        width: auto;
+        text-align: center;
+    }
+
+    select {
+        appearance: none;
+        background: none;
+    }
+
+    textarea {
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #0C294C;
+        font-size: $base-font-size;
+        height: 200px;
+        border-radius: 0;
+    }
+
+    .gform_submission_error {
+        font-size: $base-font-size;
+        text-align: center;
+        color: red;
+    }
+
+    .gfield_validation_message {
+        color: red;
+        font-size: 16px;
+    }
+
+
+
+    .gform_fields {
+        display: flex;
+        flex-wrap: wrap;
+
+        @media screen and (min-width: $l-tablet) {
+            margin: 0 -25px;
+        }
+    }
+
+    .gfield {
+        flex: 0 1 100%;
+        max-width: 100%;
+        // padding: 0 25px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+
+        @media screen and (min-width: $l-tablet) {
+            flex: 0 1 50%;
+            max-width: 50%;
+            padding: 0 25px;
+        }
+
+        &.full {
+            flex: 0 1 100%;
+            max-width: 100%;
+        }
+
+        &:nth-child(7) {
+            text-align: center;
+        }
+    }
+
+    .gfield--type-html {
+        flex: 0 1 100% !important;
+        max-width: 100% !important;
+        font-size: 13px;
+        line-height: 15px;
+
+        a {
+            color: $dark-blue;
+            text-decoration: none;
+            transition: all .15s ease;
+
+            @media (hover:hover) {
+                &:hover {
+                    color: $light-blue;
+                }
+
+            }
+        }
+    }
+
+    .gform_footer {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    button {
+        background: none;
+        border: none;
+        text-align: center;
+        padding: 0;
+
+        >span {
+            display: inline-block;
+            text-decoration: none;
+            position: relative;
+            font-size: 24px;
+            padding: 10px 0px 10px;
+            z-index: 2;
+            cursor: pointer;
+            transition: .15s linear;
+            color: $dark-blue;
+
+            >span {
+                display: inline-block;
+                transform: translateY(0px);
+                transition: .15s linear;
+            }
+
+            &:after {
+                content: '';
+                display: block;
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                height: 1px;
+                width: 100%;
+                background-color: $dark-blue;
+                transition: .15s ease-out;
+            }
+
+            &:hover {
+                padding: 10px 30px 10px;
+
+                >span {
+                    transform: translateY(-10px);
+                }
+
+                &:after {
+                    width: 100%;
+                }
+            }
+
+            &.hover-animate-up-none {
+                &:hover {
+                    span {
+                        transform: translateY(0px);
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+.gform_confirmation_message {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}

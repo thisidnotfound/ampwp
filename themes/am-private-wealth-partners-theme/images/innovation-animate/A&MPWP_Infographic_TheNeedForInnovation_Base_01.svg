@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720.79 472.99">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: none;
+      }
+
+      .cls-3 {
+        fill: url(#radial-gradient-2);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-8);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-7);
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient-6);
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient-9);
+      }
+
+      .cls-9 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-10 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-11 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-12 {
+        fill: #6a97cf;
+      }
+
+      .cls-13 {
+        fill: url(#radial-gradient);
+      }
+
+      .cls-14 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-15 {
+        fill: #3d6e91;
+      }
+
+      .cls-16 {
+        fill: url(#linear-gradient-10);
+      }
+
+      .cls-17 {
+        fill: url(#linear-gradient-11);
+      }
+
+      .cls-18 {
+        opacity: .57;
+      }
+
+      .cls-19 {
+        fill: #354757;
+      }
+
+      .cls-2 {
+        stroke: #fff;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="313.08" y1="28.77" x2="321.75" y2="148.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#79bbe7"/>
+      <stop offset="1" stop-color="#4f8abe"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="341.07" y1="188.52" x2="339.2" y2="147.46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f8abe"/>
+      <stop offset="1" stop-color="#3b688a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="437.89" y1="213.81" x2="514.05" y2="213.81" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9ddae9"/>
+      <stop offset="1" stop-color="#76a0d4"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="708.3" y1="265.54" x2="711.65" y2="265.54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9ddae9"/>
+      <stop offset=".34" stop-color="#8cc1e0"/>
+      <stop offset=".75" stop-color="#7ca8d7"/>
+      <stop offset="1" stop-color="#76a0d4"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="666.67" y1="133.96" x2="506.36" y2="218.48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#76a0d4"/>
+      <stop offset="1" stop-color="#9ddae9"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-6" x1="206.75" y1="223.03" x2="246.39" y2="223.03" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4985b6"/>
+      <stop offset="1" stop-color="#2d5883"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-7" x1="21.63" y1="197.52" x2="206.26" y2="238.28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#004d76"/>
+      <stop offset="1" stop-color="#0e7baf"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-8" x1="43.15" y1="314.55" x2="219.76" y2="314.55" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#004d76"/>
+      <stop offset="1" stop-color="#064256"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-9" x1="9.15" y1="297.03" x2="43.24" y2="297.03" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4582b4"/>
+      <stop offset="1" stop-color="#2d5a85"/>
+    </linearGradient>
+    <radialGradient id="radial-gradient" cx="323.46" cy="-96.86" fx="-146.05" fy="258.17" r="588.62" gradientUnits="userSpaceOnUse">
+      <stop offset=".77" stop-color="#8bb6e1"/>
+      <stop offset="1" stop-color="#bed1e8"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient-10" x1="589.89" y1="389.47" x2="502.08" y2="268.61" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f8abe"/>
+      <stop offset="1" stop-color="#6eb2e2"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-11" x1="219.69" y1="416.71" x2="253.09" y2="292.06" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#072c49"/>
+      <stop offset="1" stop-color="#00507b"/>
+    </linearGradient>
+    <radialGradient id="radial-gradient-2" cx="357.93" cy="-96.3" fx="357.93" fy="-96.3" r="572.48" gradientUnits="userSpaceOnUse">
+      <stop offset=".83" stop-color="#004e78"/>
+      <stop offset="1" stop-color="#072c49"/>
+    </radialGradient>
+  </defs>
+  <g id="Base">
+    <g>
+      <polygon class="cls-15" points="513.37 52.04 513.46 86.11 423.09 188.2 422.99 154.12 513.37 52.04"/>
+      <polygon class="cls-15" points="258.16 169.23 258.26 203.31 118.9 122.33 118.8 88.25 258.16 169.23"/>
+      <path class="cls-14" d="M118.8,88.25C227.35,28.45,385.3,16.39,513.37,52.04l-90.37,102.09c-53.86-13.82-118.73-8.8-164.83,15.11L118.8,88.25Z"/>
+    </g>
+    <path class="cls-11" d="M422.99,154.12l.1,34.08c-53.86-13.82-118.73-8.8-164.83,15.11l-.1-34.08c46.11-23.92,110.98-28.93,164.83-15.11Z"/>
+    <g>
+      <path class="cls-10" d="M513.95,235.04l.1,34.08c-.06-22.62-14.91-45.22-44.61-62.48-9.62-5.59-20.21-10.26-31.46-14.05l-.1-34.08c11.24,3.79,21.84,8.47,31.46,14.05,29.7,17.26,44.55,39.85,44.61,62.48Z"/>
+      <path class="cls-9" d="M711.55,234.48l.1,34.08c.03,9.37-1.06,18.73-3.25,28.03l-.1-34.08c2.19-9.3,3.28-18.67,3.25-28.03Z"/>
+      <polygon class="cls-12" points="708.3 262.52 708.4 296.59 513.19 278.68 513.1 244.6 708.3 262.52"/>
+      <path class="cls-6" d="M528.24,56.43c29.21,9.16,56.62,20.89,81.26,35.21,80.21,46.61,113.1,110.21,98.8,170.88l-195.21-17.92c4.69-25.7-9.87-52.34-43.76-72.04-9.62-5.59-20.21-10.26-31.46-14.05l90.35-102.08Z"/>
+    </g>
+    <g>
+      <path class="cls-7" d="M206.85,269.98l-.1-34.08c-.06-21.4,13.12-42.84,39.54-59.82l.1,34.08c-26.42,16.98-39.6,38.41-39.54,59.81Z"/>
+      <path class="cls-5" d="M106.93,95.1l139.36,80.99c-41.42,26.62-50.31,64.19-26.63,95.43l-176.52,52C-18,249.23,3.36,157.77,106.93,95.1Z"/>
+      <polygon class="cls-4" points="219.66 271.51 219.76 305.59 43.24 357.59 43.15 323.52 219.66 271.51"/>
+      <path class="cls-8" d="M9.24,270.55l-.1-34.08c.08,29.81,11.41,59.6,34,87.04l.1,34.08c-22.59-27.44-33.92-57.23-34-87.04Z"/>
+    </g>
+    <g>
+      <path class="cls-13" d="M705.63,272.09l.1,34.08c-12.57,39.29-45.13,76.89-97.73,107.25-52.62,30.38-117.64,49.12-185.5,56.27l-.1-34.08c67.86-7.15,132.88-25.89,185.5-56.27,52.6-30.37,85.16-67.97,97.73-107.25Z"/>
+      <polygon class="cls-19" points="422.4 435.61 422.5 469.69 392.2 356.56 392.11 322.48 422.4 435.61"/>
+      <path class="cls-16" d="M510.42,254.17l195.21,17.92c-12.57,39.29-45.13,76.89-97.73,107.25-52.62,30.38-117.64,49.12-185.5,56.27l-30.29-113.13c28.01-3.47,54.71-11.48,76.52-24.07,21.82-12.6,35.72-28.04,41.79-44.24Z"/>
+    </g>
+    <g>
+      <path class="cls-17" d="M50.69,332.15l176.52-52c6.51,6.52,14.54,12.68,24.16,18.27,33.89,19.69,79.81,28.22,124.22,25.58l30.29,113.13c-104.78,8.08-214.49-11.17-294.69-57.78-24.64-14.32-44.77-30.24-60.5-47.2Z"/>
+      <path class="cls-3" d="M405.88,437.12l.1,34.08c-104.78,8.08-214.49-11.17-294.69-57.78-24.64-14.32-44.77-30.24-60.5-47.2l-.1-34.08c15.72,16.95,35.85,32.87,60.5,47.2,80.21,46.61,189.92,65.86,294.69,57.78Z"/>
+    </g>
+    <g id="Ellipse_89" class="cls-18">
+      <ellipse class="cls-1" cx="360.4" cy="190.48" rx="360.4" ry="190.48"/>
+      <ellipse class="cls-2" cx="360.4" cy="190.48" rx="359.63" ry="189.72"/>
+    </g>
+  </g>
+</svg>

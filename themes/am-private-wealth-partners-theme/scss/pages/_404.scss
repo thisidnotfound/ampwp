@@ -1,0 +1,136 @@
+/* 404 Styles
+-------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------- */
+
+.error-hero {
+    @extend .wrapper-padding;
+    padding-top: 200px;
+    min-height: 100vh;
+    display: flex;
+    position: relative;
+    margin-bottom: -1px;
+    background-color: $dark-blue;
+    @media (min-width: $s-tablet) {
+        min-height: 768px;
+        height: 100vh;
+    }
+
+    .content {
+        @extend .l-wrapper;
+        position: relative;
+        z-index: 2;
+        display: flex;
+        align-items: flex-end;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    h1, p {
+        color: $white;
+    }
+
+    h1 {
+        font-size: 36px;
+        margin: 0;
+        @media (min-width: $s-tablet) {
+            font-size: 46px;
+        }
+    }
+
+    .bordered-header {
+        position: relative;
+        &::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: calc(50% - 80px);
+            background-color: $white;
+            height: 1px;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: 0;
+            width: calc(50% - 80px);
+            background-color: $white;
+            height: 1px;
+        }
+    }
+
+    .suggested-pages {
+        display: flex;
+        flex-wrap: wrap;
+
+        a {
+            display: block;
+            margin-top: 30px;
+            flex: 0 1 100%;
+            height: 126px;
+            padding: 0;
+            text-decoration: none;
+            @media (min-width: $s-tablet) {
+                flex: 0 1 33.333%;
+                padding: 0 10px;
+            }
+            @media (min-width: $l-tablet) {
+                flex: 0 1 33.333%;
+                padding: 0 30px;
+            }
+
+            &:hover {
+                h3 {
+                    color: $dark-blue;
+                    &::before {
+                        background-color: rgba(234, 246, 251, 0.9);
+                    }
+                }
+            }
+        }
+
+        h3 {
+            font-size: 20px;
+            margin: 15px 0;
+            color: $white;
+            padding: 20px;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            font-weight: 700;
+
+            &::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(234, 246, 251, 0);
+                z-index: 1;
+                transition: .15s linear;
+            }
+
+            span {
+                display: block;
+                width: 100%;
+                position: relative;
+                z-index: 2;
+            }
+            
+        }
+    }
+
+    > figure {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+    }
+}

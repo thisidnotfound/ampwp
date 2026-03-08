@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495.34 309.35">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        isolation: isolate;
+        opacity: .37;
+      }
+    </style>
+  </defs>
+  <g id="Dots">
+    <ellipse id="Ellipse_87" class="cls-2" cx="218.68" cy="12.19" rx="22.1" ry="12.19"/>
+    <ellipse id="Ellipse_94" class="cls-1" cx="217.91" cy="10.67" rx="10.67" ry="6.1"/>
+    <ellipse id="Ellipse_95" class="cls-2" cx="22.1" cy="143.24" rx="22.1" ry="12.19"/>
+    <ellipse id="Ellipse_96" class="cls-1" cx="21.33" cy="141.72" rx="10.67" ry="6.1"/>
+    <ellipse id="Ellipse_95-2" class="cls-2" cx="136.39" cy="297.15" rx="22.1" ry="12.19"/>
+    <ellipse id="Ellipse_96-2" class="cls-1" cx="135.62" cy="295.63" rx="10.67" ry="6.1"/>
+    <ellipse id="Ellipse_95-3" class="cls-2" cx="429.16" cy="275.46" rx="22.06" ry="12.03"/>
+    <ellipse id="Ellipse_96-3" class="cls-1" cx="428.49" cy="274.79" rx="10.7" ry="6.02"/>
+    <ellipse id="Ellipse_95-4" class="cls-2" cx="473.28" cy="91.13" rx="22.06" ry="12.03"/>
+    <ellipse id="Ellipse_96-4" class="cls-1" cx="472.61" cy="90.46" rx="10.7" ry="6.02"/>
+  </g>
+</svg>

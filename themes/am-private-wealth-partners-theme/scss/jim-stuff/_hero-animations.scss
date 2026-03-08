@@ -1,0 +1,193 @@
+@keyframes fade-in-up {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+        height: fit-content;
+    }
+}
+
+@keyframes fade-in-down {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+        /* Ensure the height expands to reveal the content */
+    }
+}
+
+.hero-carousel {
+
+
+    .splide__slide {
+        // .content>div {
+        //     overflow: hidden;
+        //     position: relative;
+        //     opacity: 0;
+        //     height: 0;
+        //     display: inline-flex;
+        //     flex-direction: column;
+        //     justify-content: center;
+        //     /* Ensure the height is initially 0 */
+        //     width: 100%;
+
+        // }
+
+        // &.is-active {
+        //     .content>div {
+        //         animation: fade-in-down 3s ease forwards;
+        //         position: relative;
+        //         display: inline-flex;
+        //         white-space: nowrap;
+        //     }
+        // }
+
+        .animate-wrap,
+        .link {
+            overflow: hidden;
+            position: relative;
+            opacity: 0;
+
+
+
+
+
+
+        }
+
+        &.is-active {
+            .animate-wrap {
+
+                &--1 {
+                    animation: fade-in-down 3s ease forwards;
+                }
+
+                &--2 {
+                    animation: fade-in-down 3s .25s ease forwards;
+                }
+
+
+            }
+
+
+            .link {
+                animation: fade-in-down 3s .5s ease forwards;
+            }
+
+            &#splide01-slide02,
+            &#splide01-slide03 {
+                .animate-wrap {
+
+                    &--1 {
+                        animation: fade-in-down 3s ease forwards;
+                    }
+
+                    &--2 {
+                        animation: fade-in-down 3s .25s ease forwards;
+                    }
+
+                    &--3 {
+                        animation: fade-in-down 3s .75s ease forwards;
+                    }
+
+                    .link {
+                        animation: fade-in-down 3s 1s ease forwards;
+                    }
+
+                }
+
+            }
+        }
+    }
+
+
+}
+
+.hero .content {
+    >div>div {
+        overflow: hidden;
+        position: relative;
+        opacity: 0;
+
+
+    }
+
+    figure {
+        opacity: 0;
+        transition: all 3s ease;
+
+    }
+
+    .animate-wrap,
+    .link {
+        overflow: hidden;
+        position: relative;
+        opacity: 0;
+
+    }
+
+    .link {
+        transition: all 3s .75s ease;
+    }
+}
+
+.hero-animate {
+    .hero {
+        .content {
+            >div>div {
+                animation: fade-in-down 3s ease forwards;
+
+            }
+
+            .animate-wrap {
+
+                &--1 {
+                    animation: fade-in-down 3s ease forwards;
+                }
+
+                &--2 {
+                    animation: fade-in-down 3s .25s ease forwards;
+                }
+
+                &--3 {
+                    animation: fade-in-down 3s .75s ease forwards;
+                }
+
+                &--4 {
+                    animation: fade-in-down 3s 1s ease forwards;
+                }
+
+
+
+            }
+
+
+
+
+        }
+
+
+
+    }
+
+    &--2 .hero .content {
+
+        figure,
+        .link {
+            opacity: 1.0;
+        }
+    }
+}
+
+.page-our-history .hero p {
+    max-width: 603px;
+}

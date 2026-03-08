@@ -1,0 +1,73 @@
+// Colors ------------------------------------------------------------- //
+// -------------------------------------------------------------------- //
+
+$white: #fff;
+$black: #000;
+$light-blue: #45A6DC;
+$very-light-blue: #EAF6FB;
+$dark-blue: #0C294C;
+
+// Background Colors
+$background-one: $dark-blue; // black
+$background-two: $white; // white
+
+// Font Colors
+$text-one: $black; // black
+$text-two: $white; // white
+
+
+// Border Colors
+$border-one: #ddd; // grey
+
+// Link Colors
+$link-one: blue; // blue
+
+
+
+// Fonts / Sizes ------------------------------------------------------ //
+// -------------------------------------------------------------------- //
+
+// Fonts
+$font-one: "Times New Roman", Times, serif; // 300(Light), 400(Regular), 700(bold)
+// $font-two: serif; // 300(Light), 400(Regular), 700(bold)
+
+// Font Sizes
+$base-font-size: 19px !default;
+
+// Header sizes
+$h1-font-size: 80px;
+$h2-font-size: 48px;
+$h3-font-size: 28px;
+$h4-font-size: 22px;
+$h5-font-size: 19px;
+$h6-font-size: 16px;
+
+
+
+// Spacing ------------------------------------------------------------ //
+// -------------------------------------------------------------------- //
+
+// Line Height
+$base-line-height: 1.47;
+$header-line-height: 1.2;
+
+// Margin
+$s-margin: 20px;
+$m-margin: 50px;
+$l-margin: 100px;
+
+// Padding
+$s-pad: 20px;
+$m-pad: 50px;
+$l-pad: 100px;
+
+
+
+// Responsive Settings ------------------------------------------------ //
+// -------------------------------------------------------------------- //
+$max-width: 1400px;
+$s-tablet: 768px;
+$bs-lg-breakpoint : 991px;
+$l-tablet: 1024px;
+$bs-xl-breakpoint : 1200px;
+$s-desktop: 1300px;

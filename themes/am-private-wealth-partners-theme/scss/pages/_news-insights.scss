@@ -1,0 +1,32 @@
+.page-news-insights {
+
+    main {
+        margin-top: 130px;
+
+        @media screen and (min-width: $max-width) {
+            margin-top: 210px;
+        }
+    }
+
+    .hero {
+        height: 350px;
+        min-height: 350px;
+        padding-top: 0;
+        padding-bottom: 0;
+
+
+
+        .content {
+            align-items: center;
+        }
+
+        h1 {
+            margin: 0;
+
+        }
+    }
+
+    .alm-layouts {
+        margin: 0 -30px;
+    }
+}

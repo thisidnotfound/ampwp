@@ -1,0 +1,567 @@
+.content-image-single-row {
+    position: relative;
+    padding-top: $m-pad;
+    padding-bottom: $m-pad;
+    @media screen and (min-width: $s-tablet) {
+        padding-top: $l-pad;
+        padding-bottom: $l-pad;
+    }
+
+    >div {
+        display: flex;
+        align-items: center;
+        height: 100%;
+
+        >div {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+    }
+
+    .bg {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 1;
+
+        &.video-active {
+            opacity: .75;
+        }
+    }
+
+    figure {
+        flex: 0 1 100%;
+        max-width: 100%;
+        order: 2;
+
+        @media screen and (min-width: $s-tablet) {
+            flex: 0 1 50%;
+            max-width: 50%;
+            order: initial;
+            margin-top: 0;
+        }
+    }
+
+    .content {
+        flex: 0 1 100%;
+        max-width: 100%;
+        order: 1;
+        margin-bottom: 50px;
+
+        @media screen and (min-width: $s-tablet) {
+            flex: 0 1 50%;
+            max-width: 50%;
+            padding-left: 50px;
+            order: initial;
+            margin-bottom: 0px;
+        }
+
+        >div {
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+    }
+
+    .content-image {
+        .content {
+            order: 1;
+            margin-bottom: 50px;
+
+            @media screen and (min-width: $s-tablet) {
+                padding-right: 50px;
+                padding-left: 0;
+                margin-bottom: 0;
+            }
+        }
+
+        figure {
+            order: 2;
+        }
+    }
+
+    h2,
+    p {
+        color: $text-two;
+        margin-top: 0;
+    }
+
+    .link {
+        margin-top: 30px;
+
+        @media screen and (min-width: $s-tablet) {
+            margin-top: 70px;
+        }
+    }
+
+    .video-container {
+        display: block;
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .video-container video {
+        min-width: 100%;
+        min-height: 100%;
+        width: auto;
+        height: auto;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+}
+
+#our-approach,
+#why-choose-am-private-wealth,
+#experience,
+#our-process,
+#our-process-animation {
+    min-height: 100vh;
+    height: fit-content;
+    @media screen and (min-width: $s-tablet) {
+        min-height: auto;
+    }
+}
+
+
+
+section#experience::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='311' height='615' viewBox='0 0 311 615'%3E%3Cdefs%3E%3CclipPath id='clip-path'%3E%3Crect id='Rectangle_5736' data-name='Rectangle 5736' width='311' height='615' transform='translate(1369 4024)' fill='%23fff' stroke='%23707070' stroke-width='1'/%3E%3C/clipPath%3E%3ClinearGradient id='linear-gradient' x1='2.354' y1='-1061.996' x2='4.566' y2='-1624.494' gradientUnits='objectBoundingBox'%3E%3Cstop offset='0' stop-color='%237a9bc4'/%3E%3Cstop offset='0' stop-color='%2335517d'/%3E%3Cstop offset='0.261' stop-color='%23cbd6e8'/%3E%3Cstop offset='0.448' stop-color='%23dee6f5'/%3E%3Cstop offset='0.557' stop-color='%23bacdea'/%3E%3Cstop offset='0.64' stop-color='%23b6cae8'/%3E%3Cstop offset='0.7' stop-color='%23aac3e5'/%3E%3Cstop offset='0.8' stop-color='%237aa5d8'/%3E%3Cstop offset='1' stop-color='%23174d6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg id='Overlay_Right_texture' data-name='Overlay Right texture' transform='translate(-1369 -4024)' opacity='0.636' clip-path='url(%23clip-path)'%3E%3Cg id='GettyImages-1135702872_Converted_' data-name='GettyImages-1135702872 %5BConverted%5D' transform='matrix(0.588, -0.809, 0.809, 0.588, 1082.002, 4584.81)' opacity='0.528'%3E%3Cg id='Group_3' data-name='Group 3' transform='translate(394.47 951.107)' opacity='0.3'%3E%3Crect id='Rectangle_13' data-name='Rectangle 13' width='250.669' height='1.217' transform='translate(0 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_4' data-name='Group 4' transform='translate(287.388 666.367)' opacity='0.3'%3E%3Crect id='Rectangle_14' data-name='Rectangle 14' width='525.674' height='1.217' transform='translate(0 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_5' data-name='Group 5' transform='translate(288.159 476.229)' opacity='0.3'%3E%3Crect id='Rectangle_15' data-name='Rectangle 15' width='357.143' height='1.217' transform='translate(0.006 0) rotate(0.3)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_6' data-name='Group 6' transform='translate(644.704 744.119)' opacity='0.3'%3E%3Crect id='Rectangle_16' data-name='Rectangle 16' width='1.217' height='259.186' transform='matrix(0.801, 0.599, -0.599, 0.801, 155.258, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_7' data-name='Group 7' transform='translate(572.874 706.179)' opacity='0.3'%3E%3Crect id='Rectangle_17' data-name='Rectangle 17' width='1.217' height='306.642' transform='matrix(0.801, 0.599, -0.599, 0.801, 183.685, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_8' data-name='Group 8' transform='translate(573.18 522.505)' opacity='0.3'%3E%3Crect id='Rectangle_18' data-name='Rectangle 18' width='1.217' height='416.766' transform='matrix(0.801, 0.599, -0.599, 0.801, 249.652, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_9' data-name='Group 9' transform='translate(429.649 427.862)' opacity='0.3'%3E%3Crect id='Rectangle_19' data-name='Rectangle 19' width='1.217' height='535.407' transform='matrix(0.801, 0.599, -0.599, 0.801, 320.72, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_10' data-name='Group 10' transform='translate(556.603 571.129)' opacity='0.3'%3E%3Crect id='Rectangle_20' data-name='Rectangle 20' width='1.217' height='26.77' transform='matrix(0.801, 0.599, -0.599, 0.801, 16.036, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_11' data-name='Group 11' transform='translate(287.223 571.188)' opacity='0.3'%3E%3Crect id='Rectangle_21' data-name='Rectangle 21' width='1.217' height='357.141' transform='translate(214.435 0) rotate(36.9)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_12' data-name='Group 12' transform='translate(485.536 92.501)' opacity='0.3'%3E%3Crect id='Rectangle_22' data-name='Rectangle 22' width='1.217' height='386.345' transform='matrix(0.801, 0.599, -0.599, 0.801, 231.429, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_13' data-name='Group 13' transform='translate(287.853 95.454)' opacity='0.3'%3E%3Crect id='Rectangle_23' data-name='Rectangle 23' width='1.217' height='476.39' transform='translate(286.035 0) rotate(36.9)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_14' data-name='Group 14' transform='translate(258.826 46.464)' opacity='0.3'%3E%3Crect id='Rectangle_24' data-name='Rectangle 24' width='1.217' height='344.972' transform='matrix(0.801, 0.599, -0.599, 0.801, 206.646, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_15' data-name='Group 15' transform='translate(179.828 809.282)' opacity='0.3'%3E%3Crect id='Rectangle_25' data-name='Rectangle 25' width='197.127' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 0.974, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_16' data-name='Group 16' transform='translate(208.805 560.731)' opacity='0.3'%3E%3Crect id='Rectangle_26' data-name='Rectangle 26' width='369.917' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 0.974, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_17' data-name='Group 17' transform='translate(358.237 666.539)' opacity='0.3'%3E%3Crect id='Rectangle_27' data-name='Rectangle 27' width='59.625' height='1.217' transform='translate(0.968 0) rotate(52.7)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_18' data-name='Group 18' transform='translate(287.172 476.039)' opacity='0.3'%3E%3Crect id='Rectangle_28' data-name='Rectangle 28' width='178.266' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 0.974, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_19' data-name='Group 19' transform='translate(429.866 475.651)' opacity='0.3'%3E%3Crect id='Rectangle_29' data-name='Rectangle 29' width='416.766' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 0.974, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_20' data-name='Group 20' transform='translate(501.089 476.598)' opacity='0.3'%3E%3Crect id='Rectangle_30' data-name='Rectangle 30' width='561.569' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 0.974, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_21' data-name='Group 21' transform='translate(358.827 0)' opacity='0.3'%3E%3Crect id='Rectangle_31' data-name='Rectangle 31' width='714.281' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 0.974, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_22' data-name='Group 22' transform='translate(164.794 618.718)' opacity='0.3'%3E%3Crect id='Rectangle_32' data-name='Rectangle 32' width='1.217' height='146.02' transform='matrix(0.801, 0.599, -0.599, 0.801, 87.469, 0)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3Cg id='Group_23' data-name='Group 23' transform='translate(0 87.428)'%3E%3Crect id='Rectangle_33' data-name='Rectangle 33' width='700.898' height='1.217' transform='translate(148.06 858.812)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_34' data-name='Rectangle 34' width='499.512' height='1.217' transform='translate(179.698 761.464)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_35' data-name='Rectangle 35' width='728.886' height='1.217' transform='translate(121.898 667.16)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_36' data-name='Rectangle 36' width='357.143' height='1.217' transform='translate(321.774 476.588) rotate(0.3)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_37' data-name='Rectangle 37' width='143.587' height='1.217' transform='translate(392.645 381.811)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_38' data-name='Rectangle 38' width='427.718' height='1.217' transform='translate(320.243 285.681)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_39' data-name='Rectangle 39' width='503.162' height='1.217' transform='translate(178.481 190.768)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_40' data-name='Rectangle 40' width='357.142' height='1.217' transform='translate(321.46 96.463)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_41' data-name='Rectangle 41' width='1.217' height='306.642' transform='matrix(0.801, 0.599, -0.599, 0.801, 790.62, 707.367)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_42' data-name='Rectangle 42' width='1.217' height='535.407' transform='matrix(0.801, 0.599, -0.599, 0.801, 856.032, 428.494)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_43' data-name='Rectangle 43' width='1.217' height='535.407' transform='matrix(0.801, 0.599, -0.599, 0.801, 785.039, 429.051)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_44' data-name='Rectangle 44' width='1.217' height='237.891' transform='matrix(0.801, 0.599, -0.599, 0.801, 606.632, 571.756)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_45' data-name='Rectangle 45' width='1.217' height='357.141' transform='matrix(0.801, 0.599, -0.599, 0.801, 535.114, 571.974)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_46' data-name='Rectangle 46' width='1.217' height='476.39' transform='matrix(0.801, 0.599, -0.599, 0.801, 677.392, 285.938)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_47' data-name='Rectangle 47' width='1.217' height='537.232' transform='matrix(0.801, 0.599, -0.599, 0.801, 750.369, 93.114)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_48' data-name='Rectangle 48' width='1.217' height='595.031' transform='translate(678.239 96.981) rotate(36.9)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_49' data-name='Rectangle 49' width='1.217' height='476.39' transform='translate(607.304 96.233) rotate(36.9)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_50' data-name='Rectangle 50' width='1.217' height='297.516' transform='translate(500.252 48.763) rotate(36.9)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_51' data-name='Rectangle 51' width='1.217' height='178.266' transform='matrix(0.801, 0.599, -0.599, 0.801, 427.376, 47.565)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_52' data-name='Rectangle 52' width='1.217' height='237.891' transform='matrix(0.801, 0.599, -0.599, 0.801, 391.631, 0)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_53' data-name='Rectangle 53' width='1.217' height='63.884' transform='translate(216.495 140.394) rotate(37.3)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_54' data-name='Rectangle 54' width='162.447' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 131.034, 793.316)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_55' data-name='Rectangle 55' width='197.127' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 214.777, 810.012)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_56' data-name='Rectangle 56' width='360.183' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 157.265, 638.233)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_57' data-name='Rectangle 57' width='237.283' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 250.738, 667.786)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_58' data-name='Rectangle 58' width='369.917' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 243.022, 562.313)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_59' data-name='Rectangle 59' width='178.266' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 321.686, 572.32)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_60' data-name='Rectangle 60' width='178.266' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 322.12, 476.77)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_61' data-name='Rectangle 61' width='602.333' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 392.951, 477.08)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_62' data-name='Rectangle 62' width='416.766' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 464.692, 477.233)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_63' data-name='Rectangle 63' width='561.569' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 536.037, 476.72)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_64' data-name='Rectangle 64' width='798.851' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 323.31, 97.642)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_65' data-name='Rectangle 65' width='737.401' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 393.825, 95.903)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_66' data-name='Rectangle 66' width='714.281' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 393.653, 1.582)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_67' data-name='Rectangle 67' width='595.032' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 500.606, 49.134)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_68' data-name='Rectangle 68' width='295.082' height='1.217' transform='matrix(0.599, 0.801, -0.801, 0.599, 680.689, 193.602)' fill='url(%23linear-gradient)'/%3E%3Crect id='Rectangle_69' data-name='Rectangle 69' width='1.217' height='476.39' transform='matrix(0.801, 0.599, -0.599, 0.801, 285.368, 620.102)' fill='url(%23linear-gradient)'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3C/svg%3E%0A");
+    background-repeat: no-repeat;
+    background-position: right center;
+    top: 0;
+    left: 0;
+}
+
+#who-we-are {
+
+    figure {
+        flex: 0 1 100%;
+        max-width: 100%;
+        display: flex;
+        align-items: center;
+
+        @media screen and (min-width: $s-tablet) {
+            flex: 0 1 55%;
+            max-width: 55%;
+        }
+    }
+
+    .content {
+        flex: 0 1 100%;
+        max-width: 100%;
+        margin-bottom: 50px;
+
+        @media screen and (min-width: $s-tablet) {
+            margin-bottom: 0;
+            flex: 0 1 45%;
+            max-width: 45%;
+            padding-right: 50px;
+            margin-bottom: 100px;
+        }
+
+        @media screen and (min-width: $s-desktop) {
+            padding-right: 150px;
+        }
+    }
+}
+
+#our-approach {
+
+    figure {
+        flex: 0 1 100%;
+        max-width: 100%;
+        display: flex;
+        align-items: center;
+
+        @media screen and (min-width: $s-tablet) {
+            flex: 0 1 55%;
+            max-width: 55%;
+        }
+    }
+
+    .content {
+        flex: 0 1 100%;
+        max-width: 100%;
+        margin-bottom: 100px;
+
+        @media screen and (min-width: $s-tablet) {
+            margin-bottom: 0;
+            flex: 0 1 45%;
+            max-width: 45%;
+            padding-left: 50px;
+        }
+
+        @media screen and (min-width: $s-desktop) {
+            padding-left: 150px;
+        }
+
+
+        h2,
+        p,
+        .link a {
+            color: $text-one;
+        }
+    }
+}
+
+#bio-cards {
+    padding-top: 100px;
+
+
+}
+
+#wealth-planning {
+
+    figure {
+        flex: 0 1 100%;
+        max-width: 100%;
+        display: flex;
+        align-items: center;
+
+        @media screen and (min-width: $s-tablet) {
+            flex: 0 1 55%;
+            max-width: 55%;
+        }
+    }
+
+    .content {
+        flex: 0 1 100%;
+        max-width: 100%;
+        margin-bottom: 50px;
+
+        @media screen and (min-width: $s-tablet) {
+            margin-bottom: 0;
+            flex: 0 1 45%;
+            max-width: 45%;
+            padding-right: 50px;
+        }
+
+        @media screen and (min-width: $s-desktop) {
+            padding-right: 150px;
+        }
+
+        h2,
+        p,
+        .link a {
+            color: $text-one;
+        }
+    }
+}
+
+#why-choose-am-private-wealth {
+
+    .content {
+        @media screen and (min-width: $l-tablet) {
+            padding-right: 100px;
+        }
+
+        @media screen and (min-width: $s-desktop) {
+            padding-right: 200px;
+        }
+    }
+}
+
+
+#experience-matters {
+    figure {
+        padding-left: 25px;
+    }
+}
+
+#decision-making,
+#individuals-families,
+#legacy-mission {
+    .content {
+        @media screen and (min-width: $l-tablet) {
+            padding-left: 100px;
+        }
+
+        @media screen and (min-width: $s-desktop) {
+            padding-left: 150px;
+        }
+    }
+}
+
+#graph {
+    .content {
+        
+        @media screen and (min-width: $s-tablet) {
+            padding-right: 100px;
+            padding-left: 0;
+        }
+        @media screen and (min-width: $s-desktop) {
+            padding-left: 100px;
+            padding-right: 200px;
+        }
+    }
+}
+
+
+#graph { 
+
+    #Line_158,
+    #Line_159,
+    #Line_159-2,
+    #Line_159-2 {
+        stroke-dasharray: 100; /* Adjust based on the length of the line */
+        stroke-dashoffset: 100; /* Hide the line initially */
+    }
+    #charities, 
+    #heirs,
+    #total,
+    #dot-1,
+    #dot-2 {
+        opacity: 0;
+    }
+
+    &.in-view {
+
+        #Line_158 {
+            transform: translateX(94px) rotate(180deg);
+            stroke-dasharray: 100; /* Adjust based on the length of the line */
+            stroke-dashoffset: 100; /* Hide the line initially */
+            animation: draw 1.6s ease-in-out .6s 1 forwards; /* Start animation immediately */
+        }
+
+        #Line_159 {
+            transform: translate(156px, 48px) rotate(180deg);
+            stroke-dasharray: 100; /* Adjust based on the length of the line */
+            stroke-dashoffset: 100; /* Hide the line initially */
+            animation: draw 1.6s ease-in-out .6s 1 forwards; /* Start animation immediately */
+        }
+
+        #Line_158-2 {
+            transform: translate(156px, 48px) rotate(180deg);
+            stroke-dasharray: 100; /* Adjust based on the length of the line */
+            stroke-dashoffset: 100; /* Hide the line initially */
+            animation: draw 1.6s ease-in-out .6s 1 forwards; /* Start animation immediately */
+        }
+
+        #Line_159-2 {
+            transform: translate(62px, 48px) rotate(180deg);
+            stroke-dasharray: 100; /* Adjust based on the length of the line */
+            stroke-dashoffset: 100; /* Hide the line initially */
+            animation: draw 1.6s ease-in-out .6s 1 forwards; /* Start animation immediately */
+        }
+
+        #charities, #heirs   {
+            opacity: 0;
+            animation: fadeIn 1.6s ease-in-out .6s 1 forwards; /* Start animation immediately */
+        }
+
+        #total {
+            opacity: 0;
+            animation: fadeIn 1.6s ease-in-out 1.6s 1 forwards; /* Start animation immediately */
+        }
+
+        #dot-1 {
+            opacity: 0;
+            transform: translate(155px, 46px) scale(1);
+            transform-origin: 10.177px 10.177px; /* Set transform origin to the center of the outer circle */
+            animation: expandContractDot1 1s ease-in-out 0s 1 forwards; /* Start animation immediately */
+        }
+
+        #dot-2 {
+            opacity: 0;
+            transform: translate(5px, 5px) scale(1);
+            transform-origin: 10.177px 10.177px; /* Set transform origin to the center of the outer circle */
+            animation: expandContractDot2 1s ease-in-out 0s 1 forwards; /* Start animation immediately */
+        }
+    }
+}
+
+#innovation {
+
+    #Line_169,
+    #Line_170,
+    #Line_170-2,
+    #Line_170-3,
+    #Line_170-4 {
+        stroke-dasharray: 320; /* Adjust based on the length of the line */
+        stroke-dashoffset: 320; /* Hide the line initially */
+    }
+
+    #Path_9297, 
+    #Path_9296,
+    #Path_9299,
+    #Path_9298,
+    #Path_9300,
+    #Ellipse_95,
+    #Ellipse_96  {
+        opacity: 0;
+    }
+
+    &.in-view {
+
+        #Ellipse_95 {
+            opacity: 0;
+            animation: fadeInLight 1s ease-in-out .25s 1 forwards; /* Start animation immediately */
+        }
+        #Ellipse_96{
+            opacity: 0;
+            animation: fadeIn 1s ease-in-out .5s 1 forwards; /* Start animation immediately */
+        }
+        #Line_170 {
+            stroke-dasharray: 187; /* Adjust based on the length of the line */
+            stroke-dashoffset: 187; /* Hide the line initially */
+            animation: draw 1.6s ease-in-out .5s 1 forwards; /* Start animation immediately */
+        }
+        #Path_9296 {
+            opacity: 0;
+            animation: fadeIn 1.6s ease-in-out .75s 1 forwards; /* Start animation immediately */
+        }
+
+
+
+        #Ellipse_95-2 {
+            opacity: 0;
+            animation: fadeInLight 1s ease-in-out .75s 1 forwards; /* Start animation immediately */
+        }
+        #Ellipse_96-2 {
+            opacity: 0;
+            animation: fadeIn 1s ease-in-out 1s 1 forwards; /* Start animation immediately */
+        }
+        #Line_170-2 {
+            stroke-dasharray: 224; /* Adjust based on the length of the line */
+            stroke-dashoffset: 224; /* Hide the line initially */
+            animation: draw 1.6s ease-in-out 1s 1 forwards; /* Start animation immediately */
+        }
+        #Path_9299 {
+            opacity: 0;
+            animation: fadeIn 1.6s ease-in-out 1.25s 1 forwards; /* Start animation immediately */
+        }
+
+
+        
+        #Ellipse_87 {
+            opacity: 0;
+            animation: fadeInLight 1s ease-in-out 1.25s 1 forwards; /* Start animation immediately */
+        }
+        #Ellipse_94 {
+            opacity: 0;
+            animation: fadeIn 1s ease-in-out 1.5s 1 forwards; /* Start animation immediately */
+        }
+        #Line_169 {
+            stroke-dasharray: 196; /* Adjust based on the length of the line */
+            stroke-dashoffset: 196; /* Hide the line initially */
+            animation: draw 1.6s ease-in-out 1.5s 1 forwards; /* Start animation immediately */
+        }
+        #Path_9297 {
+            opacity: 0;
+            animation: fadeIn 1.6s ease-in-out 1.75s 1 forwards; /* Start animation immediately */
+        }
+
+       
+
+        #Ellipse_95-3 {
+            opacity: 0;
+            animation: fadeInLight 1s ease-in-out 1.75s 1 forwards; /* Start animation immediately */
+        }
+        #Ellipse_96-3 {
+            opacity: 0;
+            animation: fadeIn 1s ease-in-out 2s 1 forwards; /* Start animation immediately */
+        }
+        #Line_170-3 {
+            stroke-dasharray: 314; /* Adjust based on the length of the line */
+            stroke-dashoffset: 314; /* Hide the line initially */
+            animation: draw 1.6s ease-in-out 2s 1 forwards; /* Start animation immediately */
+        }
+        #Path_9298 {
+            opacity: 0;
+            animation: fadeIn 1.6s ease-in-out 2.25s 1 forwards; /* Start animation immediately */
+        }
+
+
+
+        #Ellipse_95-4 {
+            opacity: 0;
+            animation: fadeInLight 1s ease-in-out 2.25s 1 forwards; /* Start animation immediately */
+        }
+        #Ellipse_96-4 {
+            opacity: 0;
+            animation: fadeIn 1s ease-in-out 2.5s 1 forwards; /* Start animation immediately */
+        }
+        #Line_170-4 {
+            stroke-dasharray: 123; /* Adjust based on the length of the line */
+            stroke-dashoffset: 123; /* Hide the line initially */
+            animation: draw 1.6s ease-in-out 2.5s 1 forwards; /* Start animation immediately */
+        }
+        #Path_9300 {
+            opacity: 0;
+            animation: fadeIn 1.6s ease-in-out 2.75s 1 forwards; /* Start animation immediately */
+        }
+    }
+}
+
+@keyframes expandContractDot1 {
+
+    0% {
+        opacity: 0;
+        transform: translate(155px, 46px) scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translate(155px, 46px) scale(1.25);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(155px, 46px) scale(1);
+    }
+}
+
+@keyframes expandContractDot2 {
+
+    0% {
+        opacity: 0;
+        transform: translate(5px, 5px) scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translate(5px, 5px) scale(1.25);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(5px, 5px) scale(1);
+    }
+}
+
+@keyframes draw {
+    to {
+        stroke-dashoffset: 0; /* Reveal the line */
+    }
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInLight {
+    to {
+        opacity: .3;
+    }
+}

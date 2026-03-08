@@ -1,0 +1,1822 @@
+# Copyright (C) 2025 Darren Cooney
+# This file is distributed under the GPL.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ajax Load More: Filters 3.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ajax-load-more-filters\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-11-13T16:00:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: ajax-load-more-filters\n"
+
+#. Plugin Name of the plugin
+#: ajax-load-more-filters.php
+msgid "Ajax Load More: Filters"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ajax-load-more-filters.php
+msgid "https://connekthq.com/plugins/ajax-load-more/filters/"
+msgstr ""
+
+#. Description of the plugin
+#: ajax-load-more-filters.php
+msgid "Ajax Load More add-on to build and manage Ajaxed filters."
+msgstr ""
+
+#. Author of the plugin
+#: ajax-load-more-filters.php
+msgid "Darren Cooney"
+msgstr ""
+
+#. Author URI of the plugin
+#: ajax-load-more-filters.php
+msgid "https://connekthq.com"
+msgstr ""
+
+#: admin/api/save.php:367
+#: ajax-load-more-filters.php:339
+#: _out/admin/api/save.php:367
+#: _out/ajax-load-more-filters.php:339
+msgid "Error: You must select at least 1 post type when using facets."
+msgstr ""
+
+#: admin/api/save.php:390
+#: ajax-load-more-filters.php:364
+#: _out/admin/api/save.php:390
+#: _out/ajax-load-more-filters.php:364
+msgid "Filter saved successfully."
+msgstr ""
+
+#: admin/api/save.php:399
+#: _out/admin/api/save.php:399
+msgid "Error - You are missing some important filter criteria. Please fill out all required fields."
+msgstr ""
+
+#: admin/functions.php:15
+#: _out/admin/functions.php:15
+msgid "What's This?"
+msgstr ""
+
+#: admin/functions.php:76
+#: _out/admin/functions.php:76
+msgid "Filter ID"
+msgstr ""
+
+#: admin/functions.php:82
+#: _out/admin/functions.php:82
+msgid "Count"
+msgstr ""
+
+#: admin/functions.php:88
+#: admin/views/edit.php:133
+#: _out/admin/functions.php:88
+#: _out/admin/views/edit.php:133
+msgid "Facets"
+msgstr ""
+
+#: admin/functions.php:93
+#: _out/admin/functions.php:93
+msgid "Index"
+msgstr ""
+
+#: admin/functions.php:97
+#: _out/admin/functions.php:97
+msgid "Date"
+msgstr ""
+
+#: admin/functions.php:119
+#: _out/admin/functions.php:119
+msgid "Edit"
+msgstr ""
+
+#: admin/functions.php:123
+#: _out/admin/functions.php:123
+msgid "Preview"
+msgstr ""
+
+#: admin/functions.php:127
+#: admin/functions.php:187
+#: _out/admin/functions.php:127
+#: _out/admin/functions.php:187
+msgid "Duplicate"
+msgstr ""
+
+#: admin/functions.php:131
+#: functions/facets/class-sidebar.php:58
+#: _out/admin/functions.php:131
+#: _out/functions/facets/class-sidebar.php:58
+msgid "Rebuild Index"
+msgstr ""
+
+#: admin/functions.php:133
+#: _out/admin/functions.php:133
+msgid "Delete"
+msgstr ""
+
+#: admin/functions.php:137
+#: _out/admin/functions.php:137
+msgid "This filter contains %1$s filter block(s)"
+msgstr ""
+
+#: admin/functions.php:153
+#: _out/admin/functions.php:153
+msgid "This filter contains %1$s indexed posts"
+msgstr ""
+
+#: admin/functions.php:163
+#: admin/views/edit.php:314
+#: _out/admin/functions.php:163
+#: _out/admin/views/edit.php:314
+msgid "Published"
+msgstr ""
+
+#: admin/functions.php:180
+#: _out/admin/functions.php:180
+msgid "Duplicate Filter"
+msgstr ""
+
+#: admin/functions.php:181
+#: _out/admin/functions.php:181
+msgid "Enter a unique filter ID and click the Duplicate button."
+msgstr ""
+
+#: admin/functions.php:188
+#: functions/facets/class-sidebar.php:61
+#: _out/admin/functions.php:188
+#: _out/functions/facets/class-sidebar.php:61
+msgid "Cancel"
+msgstr ""
+
+#: admin/functions.php:230
+#: _out/admin/functions.php:230
+msgid "It appears you don't have any filters!"
+msgstr ""
+
+#: admin/functions.php:231
+#: _out/admin/functions.php:231
+msgid "The first step in filtering with Ajax Load More is to create one!"
+msgstr ""
+
+#: admin/functions.php:233
+#: ajax-load-more-filters.php:1066
+#: _out/admin/functions.php:233
+#: _out/ajax-load-more-filters.php:1066
+msgid "Create Filter"
+msgstr ""
+
+#: admin/views/cta/filter-list.php:11
+#: _out/admin/views/cta/filter-list.php:11
+msgid "Ajax Load More Filters"
+msgstr ""
+
+#: admin/views/cta/help.php:11
+#: _out/admin/views/cta/help.php:11
+msgid "Help"
+msgstr ""
+
+#: admin/views/cta/help.php:15
+#: _out/admin/views/cta/help.php:15
+msgid "View the Filters documentation for information on implementation methods, hooks and callback functions."
+msgstr ""
+
+#: admin/views/cta/help.php:20
+#: _out/admin/views/cta/help.php:20
+msgid "Documentation"
+msgstr ""
+
+#: admin/views/cta/help.php:23
+#: admin/views/edit.php:52
+#: _out/admin/views/cta/help.php:23
+#: _out/admin/views/edit.php:52
+msgid "Settings"
+msgstr ""
+
+#: admin/views/cta/whats-new.php:10
+#: _out/admin/views/cta/whats-new.php:10
+msgid "What's New"
+msgstr ""
+
+#: admin/views/cta/whats-new.php:19
+#: _out/admin/views/cta/whats-new.php:19
+msgid "View Examples"
+msgstr ""
+
+#: admin/views/dashboard.php:17
+#: admin/views/edit.php:266
+#: admin/views/filters.php:14
+#: _out/admin/views/dashboard.php:17
+#: _out/admin/views/edit.php:266
+#: _out/admin/views/filters.php:14
+msgid "Filters"
+msgstr ""
+
+#: admin/views/dashboard.php:18
+#: _out/admin/views/dashboard.php:18
+msgid "Your Ajax Load More filters are listed below."
+msgstr ""
+
+#: admin/views/dashboard.php:21
+#: admin/views/includes/navigation.php:18
+#: _out/admin/views/dashboard.php:21
+#: _out/admin/views/includes/navigation.php:18
+msgid "Add New"
+msgstr ""
+
+#: admin/views/edit.php:35
+#: _out/admin/views/edit.php:35
+msgid "Add New Filter"
+msgstr ""
+
+#: admin/views/edit.php:36
+#: _out/admin/views/edit.php:36
+msgid "Create an Ajax Load More filter by customizing the options below."
+msgstr ""
+
+#: admin/views/edit.php:39
+#: admin/views/edit.php:359
+#: _out/admin/views/edit.php:39
+#: _out/admin/views/edit.php:359
+msgid "Filter:"
+msgstr ""
+
+#: admin/views/edit.php:41
+#: _out/admin/views/edit.php:41
+msgid "Edit this filter by adjusting the options below."
+msgstr ""
+
+#: admin/views/edit.php:44
+#: _out/admin/views/edit.php:44
+msgid "Preview Filter"
+msgstr ""
+
+#: admin/views/edit.php:53
+#: _out/admin/views/edit.php:53
+msgid "Configure this filter by entering a unique filter ID and selecting an interaction style."
+msgstr ""
+
+#: admin/views/edit.php:64
+#: _out/admin/views/edit.php:64
+msgid "ID"
+msgstr ""
+
+#: admin/views/edit.php:66
+#: _out/admin/views/edit.php:66
+msgid "The unique ID for this filter instance. The ID must be lowercase and be without spaces or hyphens."
+msgstr ""
+
+#: admin/views/edit.php:94
+#: _out/admin/views/edit.php:94
+msgid "Style"
+msgstr ""
+
+#: admin/views/edit.php:95
+#: _out/admin/views/edit.php:95
+msgid "Select a user interaction for this filter."
+msgstr ""
+
+#: admin/views/edit.php:105
+#: _out/admin/views/edit.php:105
+msgid "Select Style"
+msgstr ""
+
+#: admin/views/edit.php:106
+#: _out/admin/views/edit.php:106
+msgid "Change"
+msgstr ""
+
+#: admin/views/edit.php:107
+#: _out/admin/views/edit.php:107
+msgid "Submit Button"
+msgstr ""
+
+#: admin/views/edit.php:119
+#: _out/admin/views/edit.php:119
+msgid "Button Label"
+msgstr ""
+
+#: admin/views/edit.php:120
+#: _out/admin/views/edit.php:120
+msgid "Enter a label for the filter submit button."
+msgstr ""
+
+#: admin/views/edit.php:123
+#: admin/views/edit.php:1369
+#: admin/views/edit.php:1386
+#: ajax-load-more-filters.php:490
+#: ajax-load-more-filters.php:532
+#: functions/classes/class-settings.php:207
+#: _out/admin/views/edit.php:123
+#: _out/admin/views/edit.php:1369
+#: _out/admin/views/edit.php:1386
+#: _out/ajax-load-more-filters.php:490
+#: _out/ajax-load-more-filters.php:532
+#: _out/functions/classes/class-settings.php:207
+msgid "Submit"
+msgstr ""
+
+#: admin/views/edit.php:135
+#: _out/admin/views/edit.php:135
+msgid "Facet filtering refines the available filter options with each user selection."
+msgstr ""
+
+#: admin/views/edit.php:144
+#: _out/admin/views/edit.php:144
+msgid "Enable Facet Filtering"
+msgstr ""
+
+#: admin/views/edit.php:162
+#: _out/admin/views/edit.php:162
+msgid "Post Types"
+msgstr ""
+
+#: admin/views/edit.php:164
+#: _out/admin/views/edit.php:164
+msgid "The selected Post Types must exactly match the Post Types included in your core Ajax Load More setup."
+msgstr ""
+
+#: admin/views/edit.php:171
+#: _out/admin/views/edit.php:171
+msgid "Select the Post Types to be include in your facets."
+msgstr ""
+
+#: admin/views/edit.php:187
+#: _out/admin/views/edit.php:187
+msgid "<strong>Tip</strong>: Hold the CMD (Mac) or CTRL (PC) key to select multiple Post Types."
+msgstr ""
+
+#: admin/views/edit.php:198
+#: _out/admin/views/edit.php:198
+msgid "Inactive Filters"
+msgstr ""
+
+#: admin/views/edit.php:200
+#: _out/admin/views/edit.php:200
+msgid "By default, inactive filters are disabled (not hidden) on the frontend."
+msgstr ""
+
+#: admin/views/edit.php:209
+#: _out/admin/views/edit.php:209
+msgid "Hide Inactive Filter Options"
+msgstr ""
+
+#: admin/views/edit.php:223
+#: admin/views/edit.php:254
+#: ajax-load-more-filters.php:492
+#: _out/admin/views/edit.php:223
+#: _out/admin/views/edit.php:254
+#: _out/ajax-load-more-filters.php:492
+msgid "Reset Filters"
+msgstr ""
+
+#: admin/views/edit.php:225
+#: _out/admin/views/edit.php:225
+msgid "Add a `Reset Filters` button that clears all currently active filters."
+msgstr ""
+
+#: admin/views/edit.php:234
+#: _out/admin/views/edit.php:234
+msgid "Display <strong>Reset Filters</strong> Button"
+msgstr ""
+
+#: admin/views/edit.php:246
+#: _out/admin/views/edit.php:246
+msgid "Reset Button Label"
+msgstr ""
+
+#: admin/views/edit.php:248
+#: _out/admin/views/edit.php:248
+msgid "Enter a label for the `Reset Filters` button."
+msgstr ""
+
+#: admin/views/edit.php:267
+#: _out/admin/views/edit.php:267
+msgid "Create custom filters by adding, removing, and reordering filter blocks."
+msgstr ""
+
+#: admin/views/edit.php:271
+#: _out/admin/views/edit.php:271
+msgid "Collapse Filters"
+msgstr ""
+
+#: admin/views/edit.php:274
+#: _out/admin/views/edit.php:274
+msgid "Expand Filters"
+msgstr ""
+
+#: admin/views/edit.php:290
+#: _out/admin/views/edit.php:290
+msgid "Add Filter"
+msgstr ""
+
+#: admin/views/edit.php:319
+#: _out/admin/views/edit.php:319
+msgid "Modified"
+msgstr ""
+
+#: admin/views/edit.php:343
+#: admin/views/edit.php:1515
+#: _out/admin/views/edit.php:343
+#: _out/admin/views/edit.php:1515
+msgid "Filter Block"
+msgstr ""
+
+#: admin/views/edit.php:372
+#: _out/admin/views/edit.php:372
+msgid "Query Options"
+msgstr ""
+
+#: admin/views/edit.php:383
+#: _out/admin/views/edit.php:383
+msgid "Key"
+msgstr ""
+
+#: admin/views/edit.php:385
+#: _out/admin/views/edit.php:385
+msgid "Select a query parameter (required)."
+msgstr ""
+
+#: admin/views/edit.php:398
+#: _out/admin/views/edit.php:398
+msgid "Select Query Parameter"
+msgstr ""
+
+#: admin/views/edit.php:429
+#: _out/admin/views/edit.php:429
+msgid "Taxonomy"
+msgstr ""
+
+#: admin/views/edit.php:431
+#: _out/admin/views/edit.php:431
+msgid "Select a taxonomy."
+msgstr ""
+
+#: admin/views/edit.php:445
+#: _out/admin/views/edit.php:445
+msgid "Select Taxonomy"
+msgstr ""
+
+#: admin/views/edit.php:450
+#: _out/admin/views/edit.php:450
+msgid "Categories"
+msgstr ""
+
+#: admin/views/edit.php:457
+#: _out/admin/views/edit.php:457
+msgid "Tags"
+msgstr ""
+
+#: admin/views/edit.php:472
+#: _out/admin/views/edit.php:472
+msgid "Operator"
+msgstr ""
+
+#: admin/views/edit.php:474
+#: _out/admin/views/edit.php:474
+msgid "Operator to test."
+msgstr ""
+
+#: admin/views/edit.php:502
+#: _out/admin/views/edit.php:502
+msgid "Include Children"
+msgstr ""
+
+#: admin/views/edit.php:504
+#: _out/admin/views/edit.php:504
+msgid "Whether or not to include children in the query results for hierarchical taxonomies only"
+msgstr ""
+
+#: admin/views/edit.php:537
+#: _out/admin/views/edit.php:537
+msgid "Meta Key"
+msgstr ""
+
+#: admin/views/edit.php:539
+#: _out/admin/views/edit.php:539
+msgid "Enter custom field name"
+msgstr ""
+
+#: admin/views/edit.php:546
+#: _out/admin/views/edit.php:546
+msgid "Compare"
+msgstr ""
+
+#: admin/views/edit.php:556
+#: _out/admin/views/edit.php:556
+msgid "Select Meta Operator"
+msgstr ""
+
+#: admin/views/edit.php:570
+#: _out/admin/views/edit.php:570
+msgid "Type"
+msgstr ""
+
+#: admin/views/edit.php:580
+#: _out/admin/views/edit.php:580
+msgid "Select Meta Type"
+msgstr ""
+
+#: admin/views/edit.php:597
+#: _out/admin/views/edit.php:597
+msgid "Role"
+msgstr ""
+
+#: admin/views/edit.php:625
+#: _out/admin/views/edit.php:625
+msgid "Select an Author Role"
+msgstr ""
+
+#: admin/views/edit.php:651
+#: _out/admin/views/edit.php:651
+msgid "Exclude"
+msgstr ""
+
+#: admin/views/edit.php:653
+#: _out/admin/views/edit.php:653
+msgid "Comma separated list of IDs to exclude from being listed in this filter."
+msgstr ""
+
+#: admin/views/edit.php:673
+#: _out/admin/views/edit.php:673
+msgid "Form Field Options"
+msgstr ""
+
+#: admin/views/edit.php:683
+#: _out/admin/views/edit.php:683
+msgid "Field Type"
+msgstr ""
+
+#: admin/views/edit.php:685
+#: _out/admin/views/edit.php:685
+msgid "Select a form element for this filter (required)."
+msgstr ""
+
+#: admin/views/edit.php:699
+#: _out/admin/views/edit.php:699
+msgid "Select Field Type"
+msgstr ""
+
+#: admin/views/edit.php:712
+#: _out/admin/views/edit.php:712
+msgid "Checkbox Display Limit"
+msgstr ""
+
+#: admin/views/edit.php:713
+#: _out/admin/views/edit.php:713
+msgid "Limit the amount of checkboxes that display on page load. Remaining checkboxes will be loaded with a `Show More` button."
+msgstr ""
+
+#: admin/views/edit.php:723
+#: _out/admin/views/edit.php:723
+msgid "Limit"
+msgstr ""
+
+#: admin/views/edit.php:725
+#: _out/admin/views/edit.php:725
+msgid "Set the amount of checkboxes to display on initial page load. Leave empty to display all terms."
+msgstr ""
+
+#: admin/views/edit.php:740
+#: _out/admin/views/edit.php:740
+msgid "Button Label (Open)"
+msgstr ""
+
+#: admin/views/edit.php:742
+#: _out/admin/views/edit.php:742
+msgid "The text to be rendered on the `Show More` button. Use the %total% placeholder to display the total items remaining to be shown."
+msgstr ""
+
+#: admin/views/edit.php:748
+#: ajax-load-more-filters.php:527
+#: functions/checkbox-limit.php:17
+#: _out/admin/views/edit.php:748
+#: _out/ajax-load-more-filters.php:527
+#: _out/functions/checkbox-limit.php:17
+msgid "Show More"
+msgstr ""
+
+#: admin/views/edit.php:757
+#: _out/admin/views/edit.php:757
+msgid "Button Label (Close)"
+msgstr ""
+
+#: admin/views/edit.php:759
+#: _out/admin/views/edit.php:759
+msgid "The text to be rendered on the `Show Less` button."
+msgstr ""
+
+#: admin/views/edit.php:765
+#: ajax-load-more-filters.php:528
+#: functions/checkbox-limit.php:20
+#: _out/admin/views/edit.php:765
+#: _out/ajax-load-more-filters.php:528
+#: _out/functions/checkbox-limit.php:20
+msgid "Show Less"
+msgstr ""
+
+#: admin/views/edit.php:776
+#: _out/admin/views/edit.php:776
+msgid "Checkbox Select All Toggle"
+msgstr ""
+
+#: admin/views/edit.php:778
+#: _out/admin/views/edit.php:778
+msgid "Display a `Select All` checkbox that allows users to select/unselect all filters with a single click. This feature is not available when using Facets."
+msgstr ""
+
+#: admin/views/edit.php:789
+#: _out/admin/views/edit.php:789
+msgid "Location"
+msgstr ""
+
+#: admin/views/edit.php:791
+#: _out/admin/views/edit.php:791
+msgid "Select the placement of the toggle checkbox."
+msgstr ""
+
+#: admin/views/edit.php:805
+#: _out/admin/views/edit.php:805
+msgid "None (Do not display)"
+msgstr ""
+
+#: admin/views/edit.php:806
+#: _out/admin/views/edit.php:806
+msgid "Before (Displayed before filters)"
+msgstr ""
+
+#: admin/views/edit.php:807
+#: _out/admin/views/edit.php:807
+msgid "After (Displayed after filters)"
+msgstr ""
+
+#: admin/views/edit.php:818
+#: _out/admin/views/edit.php:818
+msgid "Checkbox Label"
+msgstr ""
+
+#: admin/views/edit.php:820
+#: _out/admin/views/edit.php:820
+msgid "The text to be rendered as the toggle checkbox label."
+msgstr ""
+
+#: admin/views/edit.php:826
+#: ajax-load-more-filters.php:553
+#: _out/admin/views/edit.php:826
+#: _out/ajax-load-more-filters.php:553
+msgid "Select All"
+msgstr ""
+
+#: admin/views/edit.php:839
+#: _out/admin/views/edit.php:839
+msgid "The <strong>Date Picker</strong> field type uses the <a href=\"https://flatpickr.js.org/\" target=\"_blank\">Flatpickr JS</a> library to display a calendar select input field."
+msgstr ""
+
+#: admin/views/edit.php:844
+#: _out/admin/views/edit.php:844
+msgid "Date Picker Options"
+msgstr ""
+
+#: admin/views/edit.php:845
+#: _out/admin/views/edit.php:845
+msgid "Date Formatting Options"
+msgstr ""
+
+#: admin/views/edit.php:845
+#: _out/admin/views/edit.php:845
+msgid "Available Locales"
+msgstr ""
+
+#: admin/views/edit.php:845
+#: _out/admin/views/edit.php:845
+msgid "Select a 2 digit locale from the list"
+msgstr ""
+
+#: admin/views/edit.php:852
+#: _out/admin/views/edit.php:852
+msgid "Mode"
+msgstr ""
+
+#: admin/views/edit.php:854
+#: _out/admin/views/edit.php:854
+msgid "Select the type of date picker. Choose between single, multiple or a date range."
+msgstr ""
+
+#: admin/views/edit.php:868
+#: _out/admin/views/edit.php:868
+msgid "Select Mode"
+msgstr ""
+
+#: admin/views/edit.php:869
+#: _out/admin/views/edit.php:869
+msgid "Single Date"
+msgstr ""
+
+#: admin/views/edit.php:870
+#: _out/admin/views/edit.php:870
+msgid "Multiple Dates"
+msgstr ""
+
+#: admin/views/edit.php:871
+#: _out/admin/views/edit.php:871
+msgid "Range"
+msgstr ""
+
+#: admin/views/edit.php:881
+#: _out/admin/views/edit.php:881
+msgid "Date Format"
+msgstr ""
+
+#: admin/views/edit.php:883
+#: _out/admin/views/edit.php:883
+msgid "The date format displayed to the user when a date is selected. Default = Y-m-d."
+msgstr ""
+
+#: admin/views/edit.php:899
+#: _out/admin/views/edit.php:899
+msgid "Localization"
+msgstr ""
+
+#: admin/views/edit.php:901
+#: _out/admin/views/edit.php:901
+msgid "Choose a locale (language) for the date picker. Default = en"
+msgstr ""
+
+#: admin/views/edit.php:919
+#: _out/admin/views/edit.php:919
+msgid "The <strong>Range Slider</strong> field type uses the <a href=\"https://refreshless.com/nouislider/\" target=\"_blank\">noUiSlider</a> library to display a draggable range selector."
+msgstr ""
+
+#: admin/views/edit.php:920
+#: _out/admin/views/edit.php:920
+msgid "Range Sliders are most commonly used when querying for custom field values such as product price (WooCommerce) or width/height measurements."
+msgstr ""
+
+#: admin/views/edit.php:925
+#: _out/admin/views/edit.php:925
+msgid "Range Slider Options"
+msgstr ""
+
+#: admin/views/edit.php:926
+#: _out/admin/views/edit.php:926
+msgid "Set the min/max value and other noUiSlider configuration options."
+msgstr ""
+
+#: admin/views/edit.php:933
+#: admin/views/edit.php:1140
+#: _out/admin/views/edit.php:933
+#: _out/admin/views/edit.php:1140
+msgid "Min Value"
+msgstr ""
+
+#: admin/views/edit.php:935
+#: _out/admin/views/edit.php:935
+msgid "Set the minimum value of the slider."
+msgstr ""
+
+#: admin/views/edit.php:949
+#: admin/views/edit.php:1157
+#: _out/admin/views/edit.php:949
+#: _out/admin/views/edit.php:1157
+msgid "Max Value"
+msgstr ""
+
+#: admin/views/edit.php:951
+#: _out/admin/views/edit.php:951
+msgid "Set the maximum value of the slider."
+msgstr ""
+
+#: admin/views/edit.php:965
+#: _out/admin/views/edit.php:965
+msgid "Steps"
+msgstr ""
+
+#: admin/views/edit.php:967
+#: _out/admin/views/edit.php:967
+msgid "Make the slide handles jump between intervals on drag - default is 1."
+msgstr ""
+
+#: admin/views/edit.php:981
+#: _out/admin/views/edit.php:981
+msgid "Display Label"
+msgstr ""
+
+#: admin/views/edit.php:983
+#: _out/admin/views/edit.php:983
+msgid "The label renders the current start & end values of the slider to the user. The {start} parameter displays the low value, while the {end} parameter displays the high value."
+msgstr ""
+
+#: admin/views/edit.php:997
+#: _out/admin/views/edit.php:997
+msgid "Orientation"
+msgstr ""
+
+#: admin/views/edit.php:999
+#: _out/admin/views/edit.php:999
+msgid "Vertical sliders default to 200px in height. You can adjust this using custom CSS."
+msgstr ""
+
+#: admin/views/edit.php:1013
+#: _out/admin/views/edit.php:1013
+msgid "Horizontal"
+msgstr ""
+
+#: admin/views/edit.php:1014
+#: _out/admin/views/edit.php:1014
+msgid "Vertical"
+msgstr ""
+
+#: admin/views/edit.php:1024
+#: _out/admin/views/edit.php:1024
+msgid "Show Decimals"
+msgstr ""
+
+#: admin/views/edit.php:1026
+#: _out/admin/views/edit.php:1026
+msgid "Render decimals in the range slider display."
+msgstr ""
+
+#: admin/views/edit.php:1040
+#: admin/views/edit.php:1067
+#: ajax-load-more-filters.php:1059
+#: _out/admin/views/edit.php:1040
+#: _out/admin/views/edit.php:1067
+#: _out/ajax-load-more-filters.php:1059
+msgid "True"
+msgstr ""
+
+#: admin/views/edit.php:1041
+#: admin/views/edit.php:1068
+#: ajax-load-more-filters.php:1060
+#: _out/admin/views/edit.php:1041
+#: _out/admin/views/edit.php:1068
+#: _out/ajax-load-more-filters.php:1060
+msgid "False"
+msgstr ""
+
+#: admin/views/edit.php:1051
+#: _out/admin/views/edit.php:1051
+msgid "Reset Button"
+msgstr ""
+
+#: admin/views/edit.php:1053
+#: _out/admin/views/edit.php:1053
+msgid "Display a reset button to clear range slider values."
+msgstr ""
+
+#: admin/views/edit.php:1075
+#: _out/admin/views/edit.php:1075
+msgid "Use the %s hook to adjust the `Reset` button label."
+msgstr ""
+
+#: admin/views/edit.php:1084
+#: _out/admin/views/edit.php:1084
+msgid "Range Slider Defaults"
+msgstr ""
+
+#: admin/views/edit.php:1085
+#: _out/admin/views/edit.php:1085
+msgid "Set the default start and end position of the drag handles."
+msgstr ""
+
+#: admin/views/edit.php:1092
+#: _out/admin/views/edit.php:1092
+msgid "Start Value"
+msgstr ""
+
+#: admin/views/edit.php:1094
+#: _out/admin/views/edit.php:1094
+msgid "If no value is set, handle will start at the Min value."
+msgstr ""
+
+#: admin/views/edit.php:1108
+#: _out/admin/views/edit.php:1108
+msgid "End Value"
+msgstr ""
+
+#: admin/views/edit.php:1110
+#: _out/admin/views/edit.php:1110
+msgid "If no value is set, handle will start at the Max value"
+msgstr ""
+
+#: admin/views/edit.php:1127
+#: _out/admin/views/edit.php:1127
+msgid "The <strong>Star Rating</strong> field type uses a <strong>Custom Field</strong> query for a numeric value."
+msgstr ""
+
+#: admin/views/edit.php:1128
+#: _out/admin/views/edit.php:1128
+msgid "You must have an existing custom field that stores an average rating value. This rating field must contain a numeric value up to a max of 10."
+msgstr ""
+
+#: admin/views/edit.php:1133
+#: _out/admin/views/edit.php:1133
+msgid "Star Rating Options"
+msgstr ""
+
+#: admin/views/edit.php:1142
+#: _out/admin/views/edit.php:1142
+msgid "Select the minimum star rating value."
+msgstr ""
+
+#: admin/views/edit.php:1159
+#: _out/admin/views/edit.php:1159
+msgid "Select the maximum star rating value."
+msgstr ""
+
+#: admin/views/edit.php:1176
+#: _out/admin/views/edit.php:1176
+msgid "Default Select Option"
+msgstr ""
+
+#: admin/views/edit.php:1178
+#: _out/admin/views/edit.php:1178
+msgid "Will be displayed as the first (default) option in the select dropdown list."
+msgstr ""
+
+#: admin/views/edit.php:1184
+#: _out/admin/views/edit.php:1184
+msgid "-- Make a Selection --"
+msgstr ""
+
+#: admin/views/edit.php:1193
+#: _out/admin/views/edit.php:1193
+msgid "Custom Values"
+msgstr ""
+
+#: admin/views/edit.php:1195
+#: _out/admin/views/edit.php:1195
+msgid "Create a list of custom filters by adding an array of label/value pairs."
+msgstr ""
+
+#: admin/views/edit.php:1204
+#: admin/views/edit.php:1208
+#: _out/admin/views/edit.php:1204
+#: _out/admin/views/edit.php:1208
+msgid "Label"
+msgstr ""
+
+#: admin/views/edit.php:1214
+#: admin/views/edit.php:1218
+#: _out/admin/views/edit.php:1214
+#: _out/admin/views/edit.php:1218
+msgid "Value"
+msgstr ""
+
+#: admin/views/edit.php:1226
+#: _out/admin/views/edit.php:1226
+msgid "order:orderby"
+msgstr ""
+
+#: admin/views/edit.php:1240
+#: admin/views/edit.php:1243
+#: _out/admin/views/edit.php:1240
+#: _out/admin/views/edit.php:1243
+msgid "Move Down"
+msgstr ""
+
+#: admin/views/edit.php:1252
+#: admin/views/edit.php:1255
+#: _out/admin/views/edit.php:1252
+#: _out/admin/views/edit.php:1255
+msgid "Move Up"
+msgstr ""
+
+#: admin/views/edit.php:1264
+#: admin/views/edit.php:1267
+#: _out/admin/views/edit.php:1264
+#: _out/admin/views/edit.php:1267
+msgid "Remove"
+msgstr ""
+
+#: admin/views/edit.php:1278
+#: _out/admin/views/edit.php:1278
+msgid "Add Value"
+msgstr ""
+
+#: admin/views/edit.php:1288
+#: _out/admin/views/edit.php:1288
+msgid "Result Count"
+msgstr ""
+
+#: admin/views/edit.php:1290
+#: _out/admin/views/edit.php:1290
+msgid "Display the total number of results beside each filter item."
+msgstr ""
+
+#: admin/views/edit.php:1299
+#: _out/admin/views/edit.php:1299
+msgid "Yes"
+msgstr ""
+
+#: admin/views/edit.php:1310
+#: _out/admin/views/edit.php:1310
+msgid "Preselected Value"
+msgstr ""
+
+#: admin/views/edit.php:1312
+#: _out/admin/views/edit.php:1312
+msgid "Set a preselected value (slug) for this filter block. The value set here will be the element selected on initial page load. Separate multiple values with a + symbol. e.g. design+development+app."
+msgstr ""
+
+#: admin/views/edit.php:1327
+#: _out/admin/views/edit.php:1327
+msgid "Default Value (Fallback)"
+msgstr ""
+
+#: admin/views/edit.php:1329
+#: _out/admin/views/edit.php:1329
+msgid "Default values allow for setting initial Ajax Load More parameters and provide a fallback for when no filters are selected. Separate multiple values with a comma. e.g. design,development,app."
+msgstr ""
+
+#: admin/views/edit.php:1344
+#: _out/admin/views/edit.php:1344
+msgid "Field Label"
+msgstr ""
+
+#: admin/views/edit.php:1346
+#: _out/admin/views/edit.php:1346
+msgid "The HTML input label for the form element."
+msgstr ""
+
+#: admin/views/edit.php:1361
+#: _out/admin/views/edit.php:1361
+msgid "Placeholder Text"
+msgstr ""
+
+#: admin/views/edit.php:1363
+#: _out/admin/views/edit.php:1363
+msgid "Placeholder text displayed on the <input> element."
+msgstr ""
+
+#: admin/views/edit.php:1378
+#: _out/admin/views/edit.php:1378
+msgid "Submit Button Label"
+msgstr ""
+
+#: admin/views/edit.php:1380
+#: _out/admin/views/edit.php:1380
+msgid "The label of the submit button."
+msgstr ""
+
+#: admin/views/edit.php:1394
+#: _out/admin/views/edit.php:1394
+msgid "Display Options"
+msgstr ""
+
+#: admin/views/edit.php:1405
+#: _out/admin/views/edit.php:1405
+msgid "Title"
+msgstr ""
+
+#: admin/views/edit.php:1407
+#: _out/admin/views/edit.php:1407
+msgid "Add an optional title for this filter block. Titles are displayed as <h3> elements above the form element."
+msgstr ""
+
+#: admin/views/edit.php:1422
+#: _out/admin/views/edit.php:1422
+msgid "Description"
+msgstr ""
+
+#: admin/views/edit.php:1424
+#: _out/admin/views/edit.php:1424
+msgid "Add an optional short description for this filter block. Descriptions are displayed as paragraphs below the Title. HTML markup is allowed."
+msgstr ""
+
+#: admin/views/edit.php:1439
+#: _out/admin/views/edit.php:1439
+msgid "Expand/Collapse Toggle"
+msgstr ""
+
+#: admin/views/edit.php:1441
+#: _out/admin/views/edit.php:1441
+msgid "Allow users to expand and collapse this filter block."
+msgstr ""
+
+#: admin/views/edit.php:1450
+#: _out/admin/views/edit.php:1450
+msgid "Display Toggle"
+msgstr ""
+
+#: admin/views/edit.php:1461
+#: _out/admin/views/edit.php:1461
+msgid "Toggle Options"
+msgstr ""
+
+#: admin/views/edit.php:1468
+#: _out/admin/views/edit.php:1468
+msgid "Initial Toggle State"
+msgstr ""
+
+#: admin/views/edit.php:1470
+#: _out/admin/views/edit.php:1470
+msgid "Set the initial open/closed state for this filter block on page load."
+msgstr ""
+
+#: admin/views/edit.php:1484
+#: _out/admin/views/edit.php:1484
+msgid "Expanded"
+msgstr ""
+
+#: admin/views/edit.php:1485
+#: _out/admin/views/edit.php:1485
+msgid "Collapsed"
+msgstr ""
+
+#: admin/views/edit.php:1497
+#: _out/admin/views/edit.php:1497
+msgid "CSS Classes"
+msgstr ""
+
+#: admin/views/edit.php:1499
+#: _out/admin/views/edit.php:1499
+msgid "Add custom CSS classnames to the container of this filter block."
+msgstr ""
+
+#: admin/views/edit.php:1517
+#: _out/admin/views/edit.php:1517
+msgid "Remove Filter"
+msgstr ""
+
+#: admin/views/includes/hookname.php:10
+#: _out/admin/views/includes/hookname.php:10
+msgid "Unique Filter ID:"
+msgstr ""
+
+#: admin/views/includes/hookname.php:12
+#: _out/admin/views/includes/hookname.php:12
+msgid "Copy Filter ID"
+msgstr ""
+
+#: admin/views/includes/instructions.php:11
+#: _out/admin/views/includes/instructions.php:11
+msgid "How to:"
+msgstr ""
+
+#: admin/views/includes/instructions.php:12
+#: _out/admin/views/includes/instructions.php:12
+msgid "Use <strong>Custom Values</strong> or the <a href=\"https://connekthq.com/plugins/ajax-load-more/docs/add-ons/filters/hooks/#alm_filters_id_key\" target=\"_blank\">alm_filter_id_key</a> filter to build the filters for this parameter."
+msgstr ""
+
+#: admin/views/includes/instructions.php:13
+#: _out/admin/views/includes/instructions.php:13
+msgid "You can override the default filter listing by using <strong>Custom Values</strong> or the <a href=\"https://connekthq.com/plugins/ajax-load-more/docs/add-ons/filters/hooks/#alm_filters_id_key\" target=\"_blank\">alm_filter_id_key</a> filter."
+msgstr ""
+
+#: admin/views/includes/instructions.php:20
+#: _out/admin/views/includes/instructions.php:20
+msgid "The <span>author</span> query parameter will filter posts by Author."
+msgstr ""
+
+#: admin/views/includes/instructions.php:23
+#: _out/admin/views/includes/instructions.php:23
+msgid "Author filters are auto-generated and displayed in alphabetical order based on the selected author role."
+msgstr ""
+
+#: admin/views/includes/instructions.php:33
+#: _out/admin/views/includes/instructions.php:33
+msgid "The <span>meta_query</span> query parameter will filter posts by custom field value."
+msgstr ""
+
+#: admin/views/includes/instructions.php:36
+#: _out/admin/views/includes/instructions.php:36
+msgid "Custom Field filters are not auto-generated and must be created manually."
+msgstr ""
+
+#: admin/views/includes/instructions.php:46
+#: _out/admin/views/includes/instructions.php:46
+msgid "The <span>post_type</span> query parameter will filter posts by Post Type."
+msgstr ""
+
+#: admin/views/includes/instructions.php:49
+#: _out/admin/views/includes/instructions.php:49
+msgid "Post Type filters are not auto-generated."
+msgstr ""
+
+#: admin/views/includes/instructions.php:59
+#: _out/admin/views/includes/instructions.php:59
+msgid "The <span>search</span> query parameter will filter posts by search term."
+msgstr ""
+
+#: admin/views/includes/instructions.php:62
+#: _out/admin/views/includes/instructions.php:62
+msgid "Use the textfield field type to render an input for searching. Entering a `Button Label` will render a separate submit button for submitting the field value."
+msgstr ""
+
+#: admin/views/includes/instructions.php:72
+#: _out/admin/views/includes/instructions.php:72
+msgid "The <span>per_page</span> query parameter adjust the posts per page returned from Ajax Load More."
+msgstr ""
+
+#: admin/views/includes/instructions.php:75
+#: _out/admin/views/includes/instructions.php:75
+msgid "Posts Per Page filters are not auto-generated."
+msgstr ""
+
+#: admin/views/includes/instructions.php:85
+#: _out/admin/views/includes/instructions.php:85
+msgid "The <span>taxonomy</span> query parameter will filter posts by taxonomy term slug."
+msgstr ""
+
+#: admin/views/includes/instructions.php:88
+#: _out/admin/views/includes/instructions.php:88
+msgid "Taxonomy term filters are auto-generated and displayed in alphabetical order."
+msgstr ""
+
+#: admin/views/includes/instructions.php:98
+#: _out/admin/views/includes/instructions.php:98
+msgid "The <span>category</span> query parameter will filter posts (by slug) that are tagged with <u>any</u> of the chosen filters."
+msgstr ""
+
+#: admin/views/includes/instructions.php:101
+#: admin/views/includes/instructions.php:114
+#: _out/admin/views/includes/instructions.php:101
+#: _out/admin/views/includes/instructions.php:114
+msgid "Category filters are auto-generated and displayed in alphabetical order based on the categories active on your website."
+msgstr ""
+
+#: admin/views/includes/instructions.php:111
+#: _out/admin/views/includes/instructions.php:111
+msgid "The <span>category__and</span> query parameter will filter posts (by ID) that have been tagged with <u>all</u> of the chosen filters."
+msgstr ""
+
+#: admin/views/includes/instructions.php:124
+#: _out/admin/views/includes/instructions.php:124
+msgid "The <span>tag</span> query parameter will filter posts (by slug) that are tagged with <u>any</u> of the chosen filters."
+msgstr ""
+
+#: admin/views/includes/instructions.php:127
+#: admin/views/includes/instructions.php:140
+#: _out/admin/views/includes/instructions.php:127
+#: _out/admin/views/includes/instructions.php:140
+msgid "Tag filters are auto-generated and displayed in alphabetical order based on the tags active on your website."
+msgstr ""
+
+#: admin/views/includes/instructions.php:137
+#: _out/admin/views/includes/instructions.php:137
+msgid "The <span>tag__and</span> query parameter will filter posts (by ID) that have been tagged with <u>all</u> of the chosen filters."
+msgstr ""
+
+#: admin/views/includes/instructions.php:150
+#: _out/admin/views/includes/instructions.php:150
+msgid "The <span>order</span> query parameter designates the ascending or descending order of the `orderby` parameter. The value of this filter can only be `ASC` or `DESC` as shown in the <a href=\"https://developer.wordpress.org/reference/classes/wp_query/#order-orderby-parameters\" target=\"_blank\">Docs</a>."
+msgstr ""
+
+#: admin/views/includes/instructions.php:163
+#: _out/admin/views/includes/instructions.php:163
+msgid "The <span>orderby</span> query parameter will order posts by the selected value. All `orderby` parameters found in the <a href=\"https://developer.wordpress.org/reference/classes/wp_query/#order-orderby-parameters\" target=\"_blank\">Docs</a> can be used as the value for this."
+msgstr ""
+
+#: admin/views/includes/instructions.php:177
+#: _out/admin/views/includes/instructions.php:177
+msgid "The <span>sort</span> query parameter requires both an <strong>Order</strong> and <strong>Orderby</strong> value to be present - sort values must be colon separated."
+msgstr ""
+
+#: admin/views/includes/instructions.php:181
+#: _out/admin/views/includes/instructions.php:181
+msgid "Custom Fields"
+msgstr ""
+
+#: admin/views/includes/instructions.php:182
+#: _out/admin/views/includes/instructions.php:182
+msgid "When sorting by custom field values, the sort orderby value must be the custom field key."
+msgstr ""
+
+#: admin/views/includes/instructions.php:186
+#: _out/admin/views/includes/instructions.php:186
+msgid "An optional 3rd parameter can also be set for <strong>meta_value</strong> (default) or <strong>meta_value_num</strong>."
+msgstr ""
+
+#: admin/views/includes/instructions.php:201
+#: _out/admin/views/includes/instructions.php:201
+msgid "The <span>day</span> query parameter will filter content by a day of the month."
+msgstr ""
+
+#: admin/views/includes/instructions.php:214
+#: _out/admin/views/includes/instructions.php:214
+msgid "The <span>month</span> query parameter will filter content by the month of the year."
+msgstr ""
+
+#: admin/views/includes/instructions.php:227
+#: _out/admin/views/includes/instructions.php:227
+msgid "The <span>year</span> query parameter will filter content by the year of the post."
+msgstr ""
+
+#: admin/views/includes/navigation.php:12
+#: _out/admin/views/includes/navigation.php:12
+msgid "Dashboard"
+msgstr ""
+
+#: admin/views/includes/navigation.php:24
+#: _out/admin/views/includes/navigation.php:24
+msgid "Tools"
+msgstr ""
+
+#: admin/views/includes/output-php.php:11
+#: _out/admin/views/includes/output-php.php:11
+msgid "Generated PHP"
+msgstr ""
+
+#: admin/views/includes/output-php.php:12
+#: _out/admin/views/includes/output-php.php:12
+msgid "The following PHP has been generated from your filter selections. This code can be added directly to a WordPress template in place of the filter shortcode."
+msgstr ""
+
+#: admin/views/includes/output-php.php:16
+#: _out/admin/views/includes/output-php.php:16
+msgid "<strong>Note</strong>: Do <strong><u>NOT</u></strong> delete this filter from the WordPress backend - it is still required for frontend functionality."
+msgstr ""
+
+#: admin/views/includes/output-php.php:26
+#: _out/admin/views/includes/output-php.php:26
+msgid "Don't forget to replace the <strong>YOUR_ALM_ID</strong> value above with your Ajax Load More ID."
+msgstr ""
+
+#: admin/views/includes/output-php.php:27
+#: _out/admin/views/includes/output-php.php:27
+msgid "Close Window"
+msgstr ""
+
+#: admin/views/includes/sidebar.php:13
+#: _out/admin/views/includes/sidebar.php:13
+msgid "Shortcode Output"
+msgstr ""
+
+#: admin/views/includes/sidebar.php:13
+#: _out/admin/views/includes/sidebar.php:13
+msgid "Use the following shortcode to generate this Ajax Load More Filter instance."
+msgstr ""
+
+#: admin/views/includes/sidebar.php:13
+#: _out/admin/views/includes/sidebar.php:13
+msgid "Don't forget to update the target parameter with the Ajax Load More ID"
+msgstr ""
+
+#: admin/views/includes/sidebar.php:20
+#: _out/admin/views/includes/sidebar.php:20
+msgid "Copied!"
+msgstr ""
+
+#: admin/views/includes/sidebar.php:21
+#: _out/admin/views/includes/sidebar.php:21
+msgid "Copy Shortcode"
+msgstr ""
+
+#: admin/views/includes/sidebar.php:24
+#: _out/admin/views/includes/sidebar.php:24
+msgid "Generate PHP"
+msgstr ""
+
+#: admin/views/tools.php:19
+#: _out/admin/views/tools.php:19
+msgid "Export Filters"
+msgstr ""
+
+#: admin/views/tools.php:20
+#: _out/admin/views/tools.php:20
+msgid "Use the Export button to export a JSON file that can be imported into another ALM Filters instance."
+msgstr ""
+
+#: admin/views/tools.php:26
+#: _out/admin/views/tools.php:26
+msgid "Select Filters for Export"
+msgstr ""
+
+#: admin/views/tools.php:28
+#: _out/admin/views/tools.php:28
+msgid "Toggle All"
+msgstr ""
+
+#: admin/views/tools.php:45
+#: _out/admin/views/tools.php:45
+msgid "Export"
+msgstr ""
+
+#: admin/views/tools.php:59
+#: _out/admin/views/tools.php:59
+msgid "Import Filters"
+msgstr ""
+
+#: admin/views/tools.php:60
+#: _out/admin/views/tools.php:60
+msgid "Select the Ajax Load More JSON file you would like to import. When you click the import button below, ALM will import the filter groups."
+msgstr ""
+
+#: admin/views/tools.php:65
+#: _out/admin/views/tools.php:65
+msgid "Select File"
+msgstr ""
+
+#: admin/views/tools.php:69
+#: _out/admin/views/tools.php:69
+msgid "Import"
+msgstr ""
+
+#. translators: %s: Filter ID & admin link
+#: ajax-load-more-filters.php:239
+#: _out/ajax-load-more-filters.php:239
+msgid "Filter <a href=\"%1$s\">%2$s</a> already exists - you need to use a unique ID for each filter."
+msgstr ""
+
+#. translators: %s: Filter ID
+#: ajax-load-more-filters.php:260
+#: _out/ajax-load-more-filters.php:260
+msgid "Filter <a href=\"%1$s\">%2$s</a> created sucessfully."
+msgstr ""
+
+#. translators: %s: Filter ID
+#: ajax-load-more-filters.php:265
+#: _out/ajax-load-more-filters.php:265
+msgid "Filter <strong>%s</strong> does not exist and could not be duplicated."
+msgstr ""
+
+#: ajax-load-more-filters.php:298
+#: _out/ajax-load-more-filters.php:298
+msgid "filter and facet index was deleted successfully."
+msgstr ""
+
+#: ajax-load-more-filters.php:300
+#: _out/ajax-load-more-filters.php:300
+msgid "filter was deleted successfully."
+msgstr ""
+
+#: ajax-load-more-filters.php:304
+#: _out/ajax-load-more-filters.php:304
+msgid "filter not found."
+msgstr ""
+
+#: ajax-load-more-filters.php:324
+#: _out/ajax-load-more-filters.php:324
+msgid "Filter does not exist."
+msgstr ""
+
+#: ajax-load-more-filters.php:329
+#: _out/ajax-load-more-filters.php:329
+msgid "No active filters found."
+msgstr ""
+
+#: ajax-load-more-filters.php:352
+#: _out/ajax-load-more-filters.php:352
+msgid "Facet reindexing triggered successfully."
+msgstr ""
+
+#: ajax-load-more-filters.php:355
+#: _out/ajax-load-more-filters.php:355
+msgid "Filter saved and facet reindexing has been triggered automatically."
+msgstr ""
+
+#. translators: %1$s is the rebuild URL
+#: ajax-load-more-filters.php:360
+#: _out/ajax-load-more-filters.php:360
+msgid "Filter saved successfully. <a href=\"%1$s\" id=\"alm-rebuild-facet-index-notice\">Rebuild Index</a>"
+msgstr ""
+
+#: ajax-load-more-filters.php:382
+#: _out/ajax-load-more-filters.php:382
+msgid "Remove filter "
+msgstr ""
+
+#: ajax-load-more-filters.php:701
+#: _out/ajax-load-more-filters.php:701
+msgid "Filter"
+msgstr ""
+
+#: ajax-load-more-filters.php:701
+#: _out/ajax-load-more-filters.php:701
+msgid "Edit Filter"
+msgstr ""
+
+#: ajax-load-more-filters.php:957
+#: _out/ajax-load-more-filters.php:957
+msgid "stars and up"
+msgstr ""
+
+#: ajax-load-more-filters.php:957
+#: _out/ajax-load-more-filters.php:957
+msgid "star and up"
+msgstr ""
+
+#: ajax-load-more-filters.php:958
+#: _out/ajax-load-more-filters.php:958
+msgid "stars"
+msgstr ""
+
+#: ajax-load-more-filters.php:1054
+#: _out/ajax-load-more-filters.php:1054
+msgid "Are you sure you want to cancel facet indexing? This will immediately cancel indexing for all facets in the queue."
+msgstr ""
+
+#: ajax-load-more-filters.php:1055
+#: _out/ajax-load-more-filters.php:1055
+msgid "Are you sure you want to rebuild the facet index for this filter?"
+msgstr ""
+
+#: ajax-load-more-filters.php:1056
+#: _out/ajax-load-more-filters.php:1056
+msgid "Are you sure you want to permanently delete"
+msgstr ""
+
+#: ajax-load-more-filters.php:1057
+#: _out/ajax-load-more-filters.php:1057
+msgid "Ordering Parameters"
+msgstr ""
+
+#: ajax-load-more-filters.php:1058
+#: _out/ajax-load-more-filters.php:1058
+msgid "Date Parameters"
+msgstr ""
+
+#: ajax-load-more-filters.php:1061
+#: _out/ajax-load-more-filters.php:1061
+msgid "Category Parameters"
+msgstr ""
+
+#: ajax-load-more-filters.php:1062
+#: _out/ajax-load-more-filters.php:1062
+msgid "Beta"
+msgstr ""
+
+#: ajax-load-more-filters.php:1063
+#: _out/ajax-load-more-filters.php:1063
+msgid "Basic Form Fields"
+msgstr ""
+
+#: ajax-load-more-filters.php:1064
+#: _out/ajax-load-more-filters.php:1064
+msgid "Advanced Form Fields"
+msgstr ""
+
+#: ajax-load-more-filters.php:1065
+#: _out/ajax-load-more-filters.php:1065
+msgid "Tag Parameters"
+msgstr ""
+
+#: ajax-load-more-filters.php:1067
+#: _out/ajax-load-more-filters.php:1067
+msgid "Save Changes"
+msgstr ""
+
+#: ajax-load-more-filters.php:1068
+#: _out/ajax-load-more-filters.php:1068
+msgid "Saving..."
+msgstr ""
+
+#: ajax-load-more-filters.php:1069
+#: _out/ajax-load-more-filters.php:1069
+msgid "Filter Saved"
+msgstr ""
+
+#: ajax-load-more-filters.php:1070
+#: _out/ajax-load-more-filters.php:1070
+msgid "Expand Filter"
+msgstr ""
+
+#: ajax-load-more-filters.php:1071
+#: _out/ajax-load-more-filters.php:1071
+msgid "Close Filter"
+msgstr ""
+
+#: functions/classes/class-settings.php:39
+#: _out/functions/classes/class-settings.php:39
+msgid "Facet Indexing"
+msgstr ""
+
+#: functions/classes/class-settings.php:46
+#: _out/functions/classes/class-settings.php:46
+msgid "Enable Background Processing"
+msgstr ""
+
+#: functions/classes/class-settings.php:53
+#: _out/functions/classes/class-settings.php:53
+msgid "Disable Filters CSS"
+msgstr ""
+
+#: functions/classes/class-settings.php:60
+#: _out/functions/classes/class-settings.php:60
+msgid "Theme Color"
+msgstr ""
+
+#: functions/classes/class-settings.php:67
+#: _out/functions/classes/class-settings.php:67
+msgid "Datepicker Theme"
+msgstr ""
+
+#: functions/classes/class-settings.php:81
+#: _out/functions/classes/class-settings.php:81
+msgid "Customize your installation of the <a href=\"http://connekthq.com/plugins/ajax-load-more/filters/\">Filters</a> add-on."
+msgstr ""
+
+#: functions/classes/class-settings.php:98
+#: _out/functions/classes/class-settings.php:98
+msgid "I want to use my own CSS styles"
+msgstr ""
+
+#: functions/classes/class-settings.php:98
+#: _out/functions/classes/class-settings.php:98
+msgid "View Filter CSS"
+msgstr ""
+
+#: functions/classes/class-settings.php:117
+#: _out/functions/classes/class-settings.php:117
+msgid "Update facet indexes when a post or custom post type is updated"
+msgstr ""
+
+#: functions/classes/class-settings.php:134
+#: _out/functions/classes/class-settings.php:134
+msgid "Allow facet indexes to be built with background processing."
+msgstr ""
+
+#: functions/classes/class-settings.php:139
+#: _out/functions/classes/class-settings.php:139
+msgid "Enable background processing"
+msgstr ""
+
+#: functions/classes/class-settings.php:143
+#: _out/functions/classes/class-settings.php:143
+msgid "Not Available"
+msgstr ""
+
+#: functions/classes/class-settings.php:144
+#: _out/functions/classes/class-settings.php:144
+msgid "It appears your site may be using basic authentication. Background processing relies on the WordPress HTTP API which which requires you to attach a username and password to the requests."
+msgstr ""
+
+#: functions/classes/class-settings.php:148
+#: _out/functions/classes/class-settings.php:148
+msgid "Learn More"
+msgstr ""
+
+#: functions/classes/class-settings.php:174
+#: _out/functions/classes/class-settings.php:174
+msgid "Choose the theme color of your Ajax Load More Filter form elements."
+msgstr ""
+
+#: functions/classes/class-settings.php:184
+#: _out/functions/classes/class-settings.php:184
+msgid "Filter Preview"
+msgstr ""
+
+#: functions/classes/class-settings.php:195
+#: functions/classes/class-settings.php:201
+#: _out/functions/classes/class-settings.php:195
+#: _out/functions/classes/class-settings.php:201
+msgid "Checked"
+msgstr ""
+
+#: functions/classes/class-settings.php:196
+#: functions/classes/class-settings.php:202
+#: _out/functions/classes/class-settings.php:196
+#: _out/functions/classes/class-settings.php:202
+msgid "Unchecked"
+msgstr ""
+
+#: functions/classes/class-settings.php:309
+#: _out/functions/classes/class-settings.php:309
+msgid "Select a <a href=\"https://flatpickr.js.org/themes/\" target=\"blank\">Theme</a> for the Datepicker Field Type."
+msgstr ""
+
+#: functions/classes/class-tools.php:45
+#: _out/functions/classes/class-tools.php:45
+msgid "No filters selected. You must select at least one filter to export."
+msgstr ""
+
+#: functions/classes/class-tools.php:82
+#: _out/functions/classes/class-tools.php:82
+msgid "Incorrect file type! You can only import JSON files."
+msgstr ""
+
+#: functions/classes/class-tools.php:92
+#: _out/functions/classes/class-tools.php:92
+msgid "Import file empty."
+msgstr ""
+
+#: functions/classes/class-tools.php:98
+#: _out/functions/classes/class-tools.php:98
+msgid "JSON file formatted incorrectly."
+msgstr ""
+
+#: functions/classes/class-tools.php:108
+#: functions/classes/class-tools.php:114
+#: functions/classes/class-tools.php:119
+#: _out/functions/classes/class-tools.php:108
+#: _out/functions/classes/class-tools.php:114
+#: _out/functions/classes/class-tools.php:119
+msgid "JSON file formatted incorrectly"
+msgstr ""
+
+#: functions/classes/class-tools.php:137
+#: _out/functions/classes/class-tools.php:137
+msgid " successfully imported"
+msgstr ""
+
+#: functions/classes/class-tools.php:141
+#: _out/functions/classes/class-tools.php:141
+msgid "An error has occurred"
+msgstr ""
+
+#: functions/display-textfield.php:87
+#: _out/functions/display-textfield.php:87
+msgid "Reset"
+msgstr ""
+
+#: functions/facets/class-facets.php:65
+#: _out/functions/facets/class-facets.php:65
+msgid "Facet indexing has been cancelled. Some indexes may be paritally built and will require a rebuild."
+msgstr ""
+
+#. translators: %s: Filter Admin link
+#: functions/facets/class-facets.php:70
+#: _out/functions/facets/class-facets.php:70
+msgid "<a href=\"%1$s\">Rebuild Cancelled Index</a>"
+msgstr ""
+
+#. translators: %s: Filter ID & Filter Admin link
+#: functions/facets/class-facets.php:97
+#: _out/functions/facets/class-facets.php:97
+msgid "A rebuild of the <a href=\"%2$s\">%1$s</a> index has been triggered successfully."
+msgstr ""
+
+#: functions/facets/class-facets.php:101
+#: _out/functions/facets/class-facets.php:101
+msgid "Filter not found and facets could not be rebuilt."
+msgstr ""
+
+#: functions/facets/class-facets.php:127
+#: _out/functions/facets/class-facets.php:127
+msgid "Missing Ajax Load More Filter ID."
+msgstr ""
+
+#. translators: %s: Filter ID & Filter Admin link
+#: functions/facets/class-facets.php:150
+#: _out/functions/facets/class-facets.php:150
+msgid "Indexer is already running! The <a href=\"%2$s\">%1$s</a> index be built once the previous processes have completed."
+msgstr ""
+
+#: functions/facets/class-facets.php:275
+#: _out/functions/facets/class-facets.php:275
+msgid "Ajax Load More: Filters -> No posts found, the facet index contains zero indexable posts."
+msgstr ""
+
+#: functions/facets/class-sidebar.php:32
+#: _out/functions/facets/class-sidebar.php:32
+msgid "Facet Index Status"
+msgstr ""
+
+#: functions/facets/class-sidebar.php:46
+#: _out/functions/facets/class-sidebar.php:46
+msgid "Fetching Index Data..."
+msgstr ""
+
+#: functions/facets/class-sidebar.php:78
+#: _out/functions/facets/class-sidebar.php:78
+msgid "Indexing of this filter will begin once the current process has completed."
+msgstr ""
+
+#. translators: %1$s is the percentage value, %2$s is the total posts indexed, %3$s is the indexed percentage.
+#: functions/facets/class-sidebar.php:100
+#: _out/functions/facets/class-sidebar.php:100
+msgid "<span>Total Posts:</span> <span class=\"alm-pre\">%2$s/%1$s</span>"
+msgstr ""
+
+#. translators: %1$s is the percentage value.
+#: functions/facets/class-sidebar.php:106
+#: _out/functions/facets/class-sidebar.php:106
+msgid "<span>Indexing Status:</span> <span class=\"alm-pre\">%1$s</span>"
+msgstr ""
+
+#. translators: %1$s is the filter ID, %2$s is the index count
+#: functions/facets/class-sidebar.php:131
+#: _out/functions/facets/class-sidebar.php:131
+msgid "The <span class=\"alm-pre\">%1$s</span> index contains <span class=\"alm-pre\">%2$s</span> posts for the following post types:"
+msgstr ""
+
+#. translators: %1$s is count, %2$s is the post type label
+#: functions/facets/class-sidebar.php:140
+#: _out/functions/facets/class-sidebar.php:140
+msgid "%1$s %2$s in index."
+msgstr ""
+
+#: functions/facets/class-sidebar.php:151
+#: _out/functions/facets/class-sidebar.php:151
+msgid "There could be a problem. The facet index contains zero indexed posts or is failing to build."
+msgstr ""
+
+#: functions/facets/class-sidebar.php:154
+#: _out/functions/facets/class-sidebar.php:154
+msgid "Try saving/updating this filter to restart the indexing process."
+msgstr ""
+
+#: functions/helpers.php:289
+#: _out/functions/helpers.php:289
+msgid " results for "
+msgstr ""
+
+#: functions/preview.php:69
+#: _out/functions/preview.php:69
+msgid "Ajax Load More Filter Preview"
+msgstr ""

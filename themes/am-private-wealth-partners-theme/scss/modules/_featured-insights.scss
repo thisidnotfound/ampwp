@@ -1,0 +1,77 @@
+.featured-insights {
+    .featured-insight {
+
+        &__image {
+            aspect-ratio: 655/524;
+        }
+        .separator {
+            color: $dark-blue;
+        }
+        .post-meta__date,
+        .post-meta__categories li {
+            font-size: 15px;
+            line-height: 22px;
+            letter-spacing: .15rem;
+            font-weight: normal;
+            color: $dark-blue;
+
+            @media (min-width: 991px) {
+                font-size: 18px;
+                line-height: 27px;
+            }
+
+        }
+    }
+
+    .splide__pagination {
+
+        width: 100%;
+        padding: 0;
+
+        @media (min-width: 768px) {
+
+            left: auto;
+            // right: calc(50vw - 700px);
+            bottom: 100px;
+            top: auto;
+            width: 300px;
+        }
+
+
+        li {
+            flex: 1 0 auto;
+            padding: 0 1rem;
+
+            &:first-child {
+                padding-left: 0;
+            }
+
+            &:last-child {
+                padding-right: 0;
+            }
+
+        }
+
+        &__page {
+
+            height: 4px;
+            opacity: 1.0;
+            background-color: $dark-blue;
+            width: 100%;
+            border-radius: 0;
+            margin: 0;
+
+            &.is-active {
+                background-color: $light-blue;
+                transform: none;
+            }
+        }
+    }
+
+    h4 {
+        font-size: 18px;
+        margin-bottom: 10px;
+        color: $dark-blue;
+    }
+
+}

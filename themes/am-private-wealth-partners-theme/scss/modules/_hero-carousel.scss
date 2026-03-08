@@ -1,0 +1,129 @@
+.hero-carousel {
+    .content {
+        @extend .wrapper-padding;
+        width: 100%;
+        height: 100vh;
+        position: relative;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        @media (min-width: 768px) {
+            min-height: 720px;
+
+        }
+
+        @media (min-width: 1024px) {
+            min-height: 767px;
+
+            @media (min-width: 1600px) {
+                min-height: 880px;
+
+            }
+        }
+
+        >div {
+            text-align: center;
+        }
+    }
+
+    figure {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+
+        &.video-active {
+            opacity: .75;
+        }
+    }
+
+    h5 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+
+    h1 {
+        margin-top: 0;
+        margin-bottom: 50px;
+        font-size: 42px;
+        text-transform: capitalize;
+
+        @media screen and (min-width: $s-tablet) {
+            font-size: 60px;
+        }
+
+        br {
+            @media screen and (max-width: $l-tablet) {
+                display: none;
+            }
+        }
+    }
+
+    .splide__pagination {
+        bottom: 50px;
+
+        >li {
+            margin: 0 11px;
+        }
+    }
+
+    .splide__pagination__page {
+        background: #fff;
+        border: 0;
+        border-radius: 0%;
+        display: inline-block;
+        height: 4px;
+        margin: 3px;
+        opacity: .7;
+        padding: 0;
+        position: relative;
+        transition: transform .2s linear;
+        width: 75px;
+
+        &.is-active {
+            transform: none;
+            background-color: $light-blue;
+        }
+    }
+
+    .video-container {
+        display: block;
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .video-container video {
+        min-width: 100%;
+        min-height: 100%;
+        width: auto;
+        height: auto;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+}
+
+.splide__list {
+    background-color: rgba($dark-blue, 0.75);
+}
+
+.splide__slide {
+    background-color: rgba($dark-blue, 0.75);
+
+    /* Prevent flashing to white */
+    transition: opacity 2s ease !important;
+    /* Slow down the fade transition */
+}

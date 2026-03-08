@@ -1,0 +1,348 @@
+.alm-listing.container-flex {
+    margin: 0 -30px !important
+}
+
+.alm-filters {
+    &-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        margin-left: -20px !important;
+        margin-right: -20px !important;
+
+
+    }
+
+
+    .select-filter-wrap {
+        margin-bottom: 2.75rem;
+
+        .alm-filters-container,
+        .alm-filters-container .alm-filter--inner,
+        .alm-filters-container .alm-filters--controls {
+            padding: 0 !important;
+        }
+    }
+
+
+    .alm-filter {
+        flex: 1 0 100%;
+
+        @media (min-width: $s-tablet) {
+            flex: 1 0 auto;
+
+            margin: 0 .5rem;
+        }
+
+
+        &:first-child {
+            margin-left: 0;
+        }
+
+        &:last-child {
+            margin-right: 0;
+        }
+
+    }
+
+    select {
+        appearance: none;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        border-radius: 0 !important;
+        border: none !important;
+        border-bottom: 1px solid $dark-blue !important;
+        width: 100%;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16.695' height='9.762' viewBox='0 0 16.695 9.762'%3E%3Cpath id='Path_19' data-name='Path 19' d='M0,0,7.641,7.641,15.281,0' transform='translate(0.707 0.707)' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E%0A");
+        background-position: calc(100% - 1rem) top;
+        background-repeat: no-repeat;
+        background-color: transparent;
+        color: $dark-blue;
+        height: auto !important;
+        padding: 11px 0 !important;
+        cursor: pointer;
+        display: flex;
+        align-items: flex-start;
+        color: $dark-blue;
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: .1rem;
+        text-transform: uppercase !important;
+        box-shadow: none !important;
+
+        option {
+            color: $dark-blue;
+            font-size: 17px;
+            line-height: 31px;
+            font-weight: 700;
+            letter-spacing: .1rem;
+        }
+
+        &:focus-visible {
+            outline: none;
+        }
+    }
+
+    &--button {
+        border-radius: 0 !important;
+        width: 103px !important;
+        height: 32px !important;
+        color: white !important;
+        font-size: 12px !important;
+        line-height: 14px !important;
+        font-weight: 400 !important;
+        background-color: $dark-blue !important;
+    }
+
+    [data-key="sort"] {
+        max-width: fit-content;
+    }
+}
+
+
+
+.alm-filter--search {
+    display: none;
+
+    @media (min-width: 991px) {
+        display: block;
+    }
+
+    .alm-filter--text {
+        border-bottom: 1px solid $dark-blue !important;
+    }
+
+    .alm-filter--text-wrap {
+        border: none !important;
+    }
+
+    label {
+        display: none;
+    }
+
+    input {
+        border: none !important;
+        box-shadow: none !important;
+        width: calc(100% - 22px) !important;
+
+        &:focus-visible {
+            outline: 1px solid $light-blue !important;
+        }
+    }
+
+    button {
+        background-color: transparent !important;
+        // width: 22px !important;
+        // height: 22px !important;
+        background-image: url("data:image/svg+xml,%3Csvg id='Search' xmlns='http://www.w3.org/2000/svg' width='21.427' height='21.427' viewBox='0 0 21.427 21.427'%3E%3Cpath id='Path_9' data-name='Path 9' d='M11.142,4a7.142,7.142,0,1,0,4.379,12.785l4.808,4.808a.893.893,0,0,0,1.263-1.263l-4.808-4.808A7.142,7.142,0,0,0,11.142,4ZM5.786,11.142A5.357,5.357,0,1,1,11.142,16.5,5.355,5.355,0,0,1,5.786,11.142Z' transform='translate(-2.214 -2.214)'/%3E%3Cpath id='Path_10' data-name='Path 10' d='M0,0H21.427V21.427H0Z' fill='none'/%3E%3C/svg%3E%0A");
+        background-repeat: no-repeat;
+        background-size: contain;
+        text-indent: -1000000px;
+        border: none !important;
+        box-shadow: none !important;
+        height: 22px !important;
+        width: 22px !important;
+        transform: translateY(5px);
+    }
+
+    .alm-filter--textfield {
+        padding-bottom: 1rem !important;
+        color: $dark-blue !important;
+        font-size: 15px !important;
+        font-weight: 700 !important;
+        letter-spacing: .1rem !important;
+
+        &::placeholder {
+            color: $dark-blue !important;
+            font-size: 15px !important;
+            font-weight: 700 !important;
+            letter-spacing: .1rem !important;
+            text-transform: uppercase !important;
+
+        }
+    }
+
+
+
+
+}
+
+.alm-filter {
+    &--radio {
+        text-align: right;
+    }
+
+    &--link {
+        padding: 0 28px 0 0px !important;
+        display: inline !important;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28.089' height='22.47' viewBox='0 0 28.089 22.47'%3E%3Cpath id='Path_8461' data-name='Path 8461' d='M6.029.411a1.405,1.405,0,0,1,1.986,0l5.618,5.618a1.4,1.4,0,0,1-1.986,1.986l-3.22-3.22V21.066a1.4,1.4,0,1,1-2.809,0V4.795L2.4,8.015A1.4,1.4,0,0,1,.412,6.029ZM19.662,17.676V1.4a1.4,1.4,0,0,1,2.809,0V17.676l3.22-3.22a1.4,1.4,0,1,1,1.986,1.986l-5.618,5.618a1.4,1.4,0,0,1-1.986,0l-5.618-5.618a1.4,1.4,0,0,1,1.986-1.986Z' transform='translate(0)'/%3E%3C/svg%3E%0A");
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: right center;
+
+        color: $dark-blue !important;
+        font-size: 17px !important;
+        font-weight: 700 !important;
+        letter-spacing: .1rem !important;
+        text-transform: uppercase !important;
+
+
+
+        &.active {
+            color: $light-blue !important;
+
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28.089' height='22.47' viewBox='0 0 28.089 22.47'%3E%3Cpath id='Path_8461' data-name='Path 8461' d='M6.029.411a1.405,1.405,0,0,1,1.986,0l5.618,5.618a1.4,1.4,0,0,1-1.986,1.986l-3.22-3.22V21.066a1.4,1.4,0,1,1-2.809,0V4.795L2.4,8.015A1.4,1.4,0,0,1,.412,6.029ZM19.662,17.676V1.4a1.4,1.4,0,0,1,2.809,0V17.676l3.22-3.22a1.4,1.4,0,1,1,1.986,1.986l-5.618,5.618a1.4,1.4,0,0,1-1.986,0l-5.618-5.618a1.4,1.4,0,0,1,1.986-1.986Z' transform='translate(0)' fill='%2345a6dc'/%3E%3C/svg%3E");
+        }
+
+
+
+        &::before {
+            right: 6px !important;
+            left: auto !important;
+            // top: 4px !important;
+            opacity: 0 !important;
+        }
+
+        &::after {
+            right: 12px !important;
+            left: auto !important;
+            // top: 4px !important;
+            opacity: 0 !important;
+        }
+    }
+
+
+}
+
+
+.alm-filters-container .alm-filter--text-wrap input[type=number],
+.alm-filters-container .alm-filter--text-wrap input[type=text] {
+    padding: 0 !important;
+
+    // @media (min-width: $bs-lg-breakpoint) {
+    //     padding: 0 10px !important;
+
+    // }
+}
+
+.color-scheme--inverted {
+    .alm-filters {
+        select {
+            color: white;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16.695' height='9.762' viewBox='0 0 16.695 9.762'%3E%3Cpath id='Path_19' data-name='Path 19' d='M0,0,7.641,7.641,15.281,0' transform='translate(0.707 0.707)' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E%0A");
+
+
+            option {
+                color: #fff;
+                font-size: 14px;
+                line-height: 18px;
+                font-weight: 500;
+                letter-spacing: .26rem;
+            }
+        }
+
+        &--button {
+            border-radius: 0 !important;
+            width: 103px !important;
+            height: 32px !important;
+            color: white !important;
+            font-size: 12px !important;
+            line-height: 14px !important;
+            font-weight: 400 !important;
+            background-color: $dark-blue !important;
+        }
+    }
+
+    .alm-filter--search {
+
+
+        @media (min-width: 768px) {
+            display: block;
+        }
+
+        input {
+            border: none;
+            box-shadow: none;
+            width: calc(100% - 22px);
+            background: transparent;
+            color: white;
+
+            &::placeholder {
+                color: white;
+                opacity: 1.0;
+            }
+
+
+            &:focus-visible {
+                outline: 1px solid $light-blue;
+            }
+        }
+
+        button {
+            background-color: transparent;
+            width: 22px;
+            height: 22px;
+            background-image: url("data:image/svg+xml,%3Csvg id='Search' xmlns='http://www.w3.org/2000/svg' width='21.427' height='21.427' viewBox='0 0 21.427 21.427'%3E%3Cpath id='Path_9' data-name='Path 9' d='M11.142,4a7.142,7.142,0,1,0,4.379,12.785l4.808,4.808a.893.893,0,0,0,1.263-1.263l-4.808-4.808A7.142,7.142,0,0,0,11.142,4ZM5.786,11.142A5.357,5.357,0,1,1,11.142,16.5,5.355,5.355,0,0,1,5.786,11.142Z' transform='translate(-2.214 -2.214)' fill='%23fff'/%3E%3Cpath id='Path_10' data-name='Path 10' d='M0,0H21.427V21.427H0Z' fill='none'/%3E%3C/svg%3E%0A");
+            background-repeat: no-repeat;
+            background-size: contain;
+            text-indent: -1000000px;
+            border: none;
+            box-shadow: none;
+        }
+    }
+}
+
+#alm-filters-biomodals.alm-filters-container {
+    width: 100%;
+    background-color: transparent;
+
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 12.5px;
+    padding-right: 5.5px;
+
+    @media (min-width: $l-tablet) {
+        max-width: 428px;
+
+    }
+
+
+
+    .alm-filter--search {
+        .alm-filter--text-wrap.has-button input[type=text] {
+            background: transparent;
+
+
+        }
+
+        .alm-filter--text-wrap input[type=text] {
+            padding: 0 !important;
+
+            @media (min-width: $s-tablet) {
+                padding: 0 10px !important;
+
+            }
+        }
+
+        .alm-filter--textfield {
+            padding-bottom: 1rem !important;
+            color: $dark-blue !important;
+            font-size: 13px !important;
+            font-weight: 700 !important;
+            letter-spacing: .1rem !important;
+
+            &::placeholder {
+                color: $dark-blue !important;
+                font-size: 13px !important;
+                font-weight: 700 !important;
+                letter-spacing: .1rem !important;
+                text-transform: uppercase !important;
+
+            }
+        }
+
+
+
+
+    }
+}

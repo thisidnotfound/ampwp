@@ -1,0 +1,132 @@
+.location-contact-form {
+    padding-bottom: 0;
+
+    > div {
+        display: flex;
+        flex-wrap: wrap;        
+    }
+
+    .location {
+        flex: 0 1 100%;
+        max-width: 100%;
+        
+        @media screen and (min-width: $s-tablet) {
+            flex: 0 1 50%;
+            max-width: 50%;
+            padding-right: 50px;
+        }
+
+        @media screen and (min-width: $s-desktop) {
+            padding-right: 140px;
+            flex: 0 1 40%;
+            max-width: 40%;
+        }
+
+        h2 {
+            position: relative;
+            padding-bottom: 20px;
+    
+            &::after {
+                content: '';
+                display: block;
+                position: absolute;
+                left: 0;
+                bottom: 0;
+                height: 2px;
+                width: 96px;
+                background: $light-blue;
+            }
+        }
+    }
+
+    .gform_wrapper {
+        margin-top: 50px;
+        flex: 0 1 100%;
+        max-width: 100%;
+        @media screen and (min-width: $s-tablet) {
+            margin-top: 0;
+            flex: 0 1 50%;
+            max-width: 50%;
+        }
+
+        @media screen and (min-width: $s-desktop) {
+            flex: 0 1 60%;
+            max-width: 60%;
+        }
+
+        .gform_submission_error {
+            font-size: $base-font-size;
+            color: red;
+        }
+    }
+
+    h4 {
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: 20px;
+        letter-spacing: 2px;
+    }
+
+    address {
+        font-style: initial;
+        span {
+            display: none;
+        }
+    }
+}
+
+
+.locations {
+    text-align: center;
+
+    > div {
+        > div {
+            display: flex;
+            flex-wrap: wrap;  
+            @media screen and (min-width: $s-tablet) {
+                margin: 0 -25px;
+            }  
+        }
+    }
+
+    .location {
+        flex: 0 1 100%;
+        max-width: 100%;
+        margin-bottom: 50px;
+        @media screen and (min-width: $s-tablet) {
+            flex: 0 1 33.333%;
+            max-width: 33.333%;
+            padding: 0 25px;
+        }
+    }
+
+    h4 {
+        text-transform: uppercase;
+        font-weight: 700;
+        margin-bottom: 20px;
+        letter-spacing: 2px;
+
+        position: relative;
+        padding-bottom: 20px;
+
+        &::after {
+            content: '';
+            display: block;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: 0;
+            height: 1px;
+            width: 96px;
+            background: $dark-blue;
+        }
+    }
+    address {
+        font-style: initial;
+    }
+
+
+    h2 {
+        margin-bottom: 75px;
+    }
+}

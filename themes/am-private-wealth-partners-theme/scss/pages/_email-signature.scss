@@ -1,0 +1,82 @@
+.page-template-email-signature {
+    .col-12 {
+        padding: 0;
+    }
+
+    .hero-legal>.container {
+        padding-top: 200px;
+
+    }
+
+    .copy-button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        background-color: #15365e;
+        color: white;
+        border: none;
+        cursor: pointer;
+        transition: .15s linear;
+    }
+
+    .copy-button:hover {
+        background-color: #45A6DC;
+    }
+}
+
+#update-signature-button {
+	background: none;
+	border: none;
+	text-align: center;
+	padding: 0;
+
+	>span {
+		display: inline-block;
+		text-decoration: none;
+		position: relative;
+		font-size: 24px;
+		padding: 10px 0px 10px;
+		z-index: 2;
+		cursor: pointer;
+		transition: .15s linear;
+		color: $dark-blue;
+
+		>span {
+			display: inline-block;
+			transform: translateY(0px);
+			transition: .15s linear;
+		}
+
+		&:after {
+			content: '';
+			display: block;
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			height: 1px;
+			width: 100%;
+			background-color: $dark-blue;
+			transition: .15s ease-out;
+		}
+
+		&:hover {
+			padding: 10px 30px 10px;
+
+			>span {
+				transform: translateY(-10px);
+			}
+
+			&:after {
+				width: 100%;
+			}
+		}
+
+		&.hover-animate-up-none {
+			&:hover {
+				span {
+					transform: translateY(0px);
+				}
+			}
+		}
+	
+	}
+}

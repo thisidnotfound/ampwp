@@ -1,0 +1,642 @@
+/* Trust, Estate & Foundation Landing Page Styles */
+
+/* Hero Section */
+.hero-trust-estate-foundation {
+    min-height: 100vh;
+    position: relative;
+    background: linear-gradient(135deg, #0C294C 0%, #1a3d5f 100%);
+    
+    .hero-background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: url('../images/trust-estate-hero-bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(12, 41, 76, 0.85);
+        }
+    }
+    
+    .content {
+        position: relative;
+        z-index: 2;
+        padding: 120px 0;
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            
+            h1 {
+                color: #ffffff;
+                font-size: 80px;
+                line-height: 1.1;
+                margin-bottom: 30px;
+                
+                @media (max-width: 991px) {
+                    font-size: 60px;
+                }
+                
+                @media (max-width: 768px) {
+                    font-size: 40px;
+                }
+            }
+            
+            .font-size-24 {
+                color: #EAF6FB;
+                font-size: 24px;
+                line-height: 36px;
+            }
+            
+            .hero-description {
+                p {
+                    color: #ffffff;
+                    font-size: 19px;
+                    line-height: 1.47;
+                    opacity: 0.9;
+                }
+            }
+            
+            .btn-primary {
+                display: inline-block;
+                padding: 18px 40px;
+                background: #45A6DC;
+                color: #ffffff;
+                text-decoration: none;
+                border-radius: 4px;
+                font-weight: 600;
+                transition: all 0.3s ease;
+                position: relative;
+                overflow: hidden;
+                
+                &:hover {
+                    background: #3a8bc7;
+                    transform: translateY(-2px);
+                }
+                
+                .link-text {
+                    position: relative;
+                    z-index: 2;
+                }
+                
+                .link-accent {
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 3px;
+                    background: #ffffff;
+                    transform: scaleX(0);
+                    transform-origin: left;
+                    transition: transform 0.3s ease;
+                }
+                
+                &:hover .link-accent {
+                    transform: scaleX(1);
+                }
+            }
+        }
+    }
+}
+
+/* Services Section */
+.trust-estate-services {
+    padding: 100px 0;
+    background: #ffffff;
+    
+    .section-header {
+        h2 {
+            color: #0C294C;
+            margin-bottom: 20px;
+        }
+        
+        p {
+            color: #45A6DC;
+            font-style: italic;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    }
+    
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 30px;
+        margin-top: 60px;
+        
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+    }
+    
+    .service-box {
+        background: #ffffff;
+        border: 2px solid #EAF6FB;
+        border-radius: 8px;
+        padding: 30px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        
+        &:hover {
+            border-color: #45A6DC;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(69, 166, 220, 0.1);
+        }
+        
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: #45A6DC;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s ease;
+        }
+        
+        &:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .service-content {
+            margin-bottom: 20px;
+            
+            .service-title {
+                color: #0C294C;
+                font-size: 24px;
+                line-height: 1.3;
+                margin-bottom: 15px;
+                font-weight: 600;
+            }
+            
+            p {
+                color: #333333;
+                font-size: 16px;
+                line-height: 1.6;
+            }
+        }
+        
+        .service-link {
+            .learn-more {
+                display: inline-flex;
+                align-items: center;
+                color: #45A6DC;
+                text-decoration: none;
+                font-weight: 600;
+                transition: all 0.3s ease;
+                
+                &:hover {
+                    color: #0C294C;
+                    
+                    .arrow {
+                        transform: translateX(5px);
+                    }
+                }
+                
+                .arrow {
+                    margin-left: 8px;
+                    transition: transform 0.3s ease;
+                    
+                    &::after {
+                        content: '→';
+                        font-size: 18px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Why A&M Trust Section */
+.why-am-trust {
+    padding: 100px 0;
+    background: #EAF6FB;
+    
+    .section-header {
+        h2 {
+            color: #0C294C;
+        }
+    }
+    
+    .reasons-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        margin-top: 60px;
+        
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+    }
+    
+    .reason-item {
+        text-align: center;
+        
+        .reason-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: #45A6DC;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            
+            &::before {
+                content: '';
+                position: absolute;
+                width: 60px;
+                height: 60px;
+                background: #ffffff;
+                border-radius: 50%;
+                z-index: 1;
+            }
+            
+            div {
+                position: relative;
+                z-index: 2;
+                width: 30px;
+                height: 30px;
+                background: #0C294C;
+                border-radius: 4px;
+            }
+        }
+        
+        .reason-title {
+            color: #0C294C;
+            font-size: 22px;
+            line-height: 1.3;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        p {
+            color: #333333;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+    }
+}
+
+/* Insights Section */
+.trust-estate-insights {
+    padding: 100px 0;
+    background: #ffffff;
+    
+    .section-header {
+        h2 {
+            color: #0C294C;
+        }
+    }
+    
+    .insights-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        margin-top: 60px;
+        
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+    }
+    
+    .insight-item {
+        background: #ffffff;
+        border: 1px solid #EAF6FB;
+        border-radius: 8px;
+        padding: 30px;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            border-color: #45A6DC;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(69, 166, 220, 0.1);
+        }
+        
+        &.featured {
+            background: #0C294C;
+            border-color: #0C294C;
+            
+            .insight-content {
+                .insight-eyebrow {
+                    color: #45A6DC;
+                    font-size: 14px;
+                    text-transform: uppercase;
+                    letter-spacing: 1px;
+                    margin-bottom: 10px;
+                    font-weight: 600;
+                }
+                
+                .insight-title {
+                    a {
+                        color: #ffffff;
+                        
+                        &:hover {
+                            color: #45A6DC;
+                        }
+                    }
+                }
+                
+                .insight-excerpt {
+                    p {
+                        color: #EAF6FB;
+                    }
+                }
+                
+                .take-survey {
+                    background: #45A6DC;
+                    color: #ffffff;
+                    padding: 12px 24px;
+                    border-radius: 4px;
+                    
+                    &:hover {
+                        background: #3a8bc7;
+                    }
+                }
+            }
+        }
+        
+        .insight-content {
+            .insight-title {
+                margin-bottom: 15px;
+                
+                a {
+                    color: #0C294C;
+                    text-decoration: none;
+                    font-size: 20px;
+                    line-height: 1.3;
+                    font-weight: 600;
+                    transition: color 0.3s ease;
+                    
+                    &:hover {
+                        color: #45A6DC;
+                    }
+                }
+            }
+            
+            .insight-excerpt {
+                margin-bottom: 20px;
+                
+                p {
+                    color: #666666;
+                    font-size: 16px;
+                    line-height: 1.6;
+                }
+            }
+            
+            .read-more {
+                display: inline-flex;
+                align-items: center;
+                color: #45A6DC;
+                text-decoration: none;
+                font-weight: 600;
+                transition: all 0.3s ease;
+                
+                &:hover {
+                    color: #0C294C;
+                    
+                    .arrow {
+                        transform: translateX(5px);
+                    }
+                }
+                
+                .arrow {
+                    margin-left: 8px;
+                    transition: transform 0.3s ease;
+                    
+                    &::after {
+                        content: '→';
+                        font-size: 18px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Contact Section */
+.trust-estate-contact {
+    padding: 100px 0;
+    background: #EAF6FB;
+    
+    .section-header {
+        h2 {
+            color: #0C294C;
+        }
+        
+        p {
+            color: #45A6DC;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    }
+    
+    .contact-content {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 60px;
+        margin-top: 60px;
+        
+        @media (max-width: 991px) {
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+    }
+    
+    .team-members {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+    }
+    
+    .team-member {
+        background: #ffffff;
+        border-radius: 8px;
+        padding: 40px;
+        box-shadow: 0 4px 20px rgba(12, 41, 76, 0.08);
+        
+        .member-info {
+            .member-name {
+                color: #0C294C;
+                font-size: 24px;
+                line-height: 1.3;
+                margin-bottom: 8px;
+                font-weight: 600;
+            }
+            
+            .member-title {
+                color: #45A6DC;
+                font-size: 16px;
+                line-height: 1.4;
+                margin-bottom: 20px;
+                font-weight: 500;
+            }
+            
+            .member-description {
+                color: #666666;
+                font-size: 16px;
+                line-height: 1.6;
+                margin-bottom: 25px;
+            }
+            
+            .member-contact {
+                .email-link {
+                    display: inline-flex;
+                    align-items: center;
+                    color: #45A6DC;
+                    text-decoration: none;
+                    font-weight: 600;
+                    transition: all 0.3s ease;
+                    
+                    &:hover {
+                        color: #0C294C;
+                        
+                        .arrow {
+                            transform: translateX(5px);
+                        }
+                    }
+                    
+                    .arrow {
+                        margin-left: 8px;
+                        transition: transform 0.3s ease;
+                        
+                        &::after {
+                            content: '→';
+                            font-size: 18px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    .location-info {
+        background: #ffffff;
+        border-radius: 8px;
+        padding: 40px;
+        box-shadow: 0 4px 20px rgba(12, 41, 76, 0.08);
+        
+        .location-header {
+            margin-bottom: 25px;
+            
+            h3 {
+                color: #0C294C;
+                font-size: 24px;
+                line-height: 1.3;
+                font-weight: 600;
+            }
+        }
+        
+        .location-details {
+            h4 {
+                color: #45A6DC;
+                font-size: 18px;
+                line-height: 1.3;
+                margin-bottom: 15px;
+                font-weight: 600;
+            }
+            
+            .address {
+                color: #666666;
+                font-size: 16px;
+                line-height: 1.6;
+                margin-bottom: 25px;
+            }
+            
+            .get-directions {
+                display: inline-flex;
+                align-items: center;
+                color: #45A6DC;
+                text-decoration: none;
+                font-weight: 600;
+                transition: all 0.3s ease;
+                
+                &:hover {
+                    color: #0C294C;
+                    
+                    .arrow {
+                        transform: translateX(5px);
+                    }
+                }
+                
+                .arrow {
+                    margin-left: 8px;
+                    transition: transform 0.3s ease;
+                    
+                    &::after {
+                        content: '→';
+                        font-size: 18px;
+                    }
+                }
+            }
+        }
+    }
+    
+    .disclosures {
+        margin-top: 60px;
+        background: #ffffff;
+        border-radius: 8px;
+        padding: 30px;
+        border: 1px solid #EAF6FB;
+        
+        .disclosure-header {
+            margin-bottom: 20px;
+            
+            h4 {
+                color: #0C294C;
+                font-size: 18px;
+                line-height: 1.3;
+                font-weight: 600;
+            }
+        }
+        
+        .disclosure-content {
+            p {
+                color: #666666;
+                font-size: 14px;
+                line-height: 1.6;
+                font-style: italic;
+            }
+        }
+    }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-trust-estate-foundation .content {
+        padding: 80px 0;
+    }
+    
+    .trust-estate-services,
+    .why-am-trust,
+    .trust-estate-insights,
+    .trust-estate-contact {
+        padding: 60px 0;
+    }
+    
+    .section-header h2 {
+        font-size: 36px !important;
+    }
+}

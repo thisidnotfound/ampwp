@@ -1,0 +1,149 @@
+/* Footer Styles
+-------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------- */
+
+footer {
+    @extend .wrapper-padding;
+    padding-bottom: 50px;
+    background-color: $background-one;
+    color: $text-two;
+
+    > div {
+        @extend .l-wrapper;
+        
+    }
+
+    .upper {
+        @media screen and (min-width: $l-tablet) {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        @media screen and (min-width: $max-width) {
+            flex-wrap: nowrap;
+        }
+
+        .logo {
+            flex: 0 1 100%;
+            @media screen and (min-width: $max-width) {
+                flex:auto;
+            }
+        }
+    }
+
+    .lower {
+        border-top: 1px solid #D8D8D8;
+        margin-top: 50px;
+        padding-top: 50px;
+        display: flex;
+        flex-wrap: wrap;
+        text-align: center;
+        @media screen and (min-width: $l-tablet) {
+            justify-content: space-between;
+            flex-wrap: nowrap;
+        }
+
+        p, address {
+            margin: 0 0 20px;
+            font-style: italic;
+            font-size: 15px;
+            display: block;
+            width: 100%;
+            @media screen and (min-width: $l-tablet) {
+                margin: 0;
+                width: auto;
+            }
+
+            br {
+                display: none;
+            }
+        }
+
+
+
+
+    }
+}
+
+.footer-navigation {
+    margin-top: 50px;
+    @media screen and (min-width: $l-tablet) {
+        margin-top: 0;
+    }
+
+    > ul {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        @media screen and (min-width: $s-tablet) {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: nowrap;
+        }
+        > li {
+            flex: 0 1 50%;
+            margin-top: 20px;
+            @media screen and (min-width: $s-tablet) {
+                padding-right: 25px;
+            }
+            @media screen and (min-width: $l-tablet) {
+                margin-top: 50px;
+                padding-right: 25px;
+            }
+            @media screen and (min-width: $max-width) {
+                margin-top: 0;
+                // padding-right: 25px;
+            }
+            > a {
+                color: $text-two;
+                text-decoration: none;
+                font-size: 17px;
+                font-weight: 700;
+            }
+        }
+
+        .sub-menu {
+            li {
+                a {
+                    color: $text-two;
+                    text-decoration: none;
+                    font-size: 17px;
+                }
+            }
+        }
+    }
+}
+
+
+.legal {
+    margin-top: 50px;
+    @media screen and (min-width: $l-tablet) {
+        text-align: right;
+    }
+    @media screen and (min-width: $max-width) {
+        // text-align: right;
+        margin-top: 0;
+    }
+
+    .icon {
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+}
+
+.legal-navigation {
+    
+    @media screen and (min-width: $l-tablet) {
+        margin-top: 0;
+    }
+    > ul {
+        > li {
+            > a {
+                color: $text-two;
+                text-decoration: none;
+                font-size: 15px;
+                font-weight: 400;
+            }
+        }
+    }
+}

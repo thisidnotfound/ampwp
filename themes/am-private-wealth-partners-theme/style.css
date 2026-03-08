@@ -1,0 +1,465 @@
+/*
+ Theme Name:   AM Private Wealth Partners Theme
+ Description:  Custom theme built for AM Private Wealth Partners
+ Author:       John Balnaves
+ Author URI:   https://johnbalnaves.com/
+ Version:      0.1.0
+ License:      GNU General Public License v2 or later
+ License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+ Tags:         accessibility-ready
+ Text Domain:  jb-theme
+*/
+
+/* --------------------------------------------------------------------------
+   Trust, Estate & Foundation landing page
+
+   Notes:
+   - The theme's `content-image-single-row` module forces white text. We add
+     a lightweight theme modifier (`theme-light` / `theme-dark`) to flip colors
+     when backgrounds are light.
+   - Service details are collapsed panels that expand from the 6 service cards.
+-------------------------------------------------------------------------- */
+
+/* Scroll reveal (progressive enhancement)
+   - Uses existing Waypoints behavior which toggles `.in-view` on `.content-module`.
+   - Only applies when JS has initialized (`body.hero-animate`).
+*/
+body.hero-animate.page-template-page-trust-estate-foundation .content-module {
+  --tef-reveal-y: 18px;
+  --tef-reveal-dur: 650ms;
+  --tef-reveal-ease: cubic-bezier(0.2, 0.85, 0.2, 1);
+}
+
+/* TEF hero logo (right column) */
+#trust-estate-foundation-hero .tef-hero-logo {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  #trust-estate-foundation-hero .tef-hero-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0; /* override default mobile margin */
+  }
+
+  #trust-estate-foundation-hero .tef-hero-logo__img {
+    width: min(460px, 100%);
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 10px 28px rgba(0, 0, 0, 0.35));
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+    will-change: transform, opacity;
+    transition: opacity 900ms cubic-bezier(0.2, 0.85, 0.2, 1), transform 900ms cubic-bezier(0.2, 0.85, 0.2, 1);
+  }
+}
+
+/* Animate logo in after hero load */
+body.hero-animate--2 #trust-estate-foundation-hero .tef-hero-logo__img {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #trust-estate-foundation-hero .tef-hero-logo__img {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@keyframes tef-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(var(--tef-reveal-y));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) .section-header,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) h2,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) h3,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) p,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) .link,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) .cards > .card,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) .splide {
+  opacity: 0;
+  transform: translateY(var(--tef-reveal-y));
+  transition: opacity var(--tef-reveal-dur) var(--tef-reveal-ease), transform var(--tef-reveal-dur) var(--tef-reveal-ease);
+}
+
+body.hero-animate.page-template-page-trust-estate-foundation .content-module.in-view .section-header,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module.in-view h2,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module.in-view h3,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module.in-view p,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module.in-view .link,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module.in-view .cards > .card,
+body.hero-animate.page-template-page-trust-estate-foundation .content-module.in-view .splide {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Bio modals use `position: fixed`; avoid applying transforms to bio cards,
+   because any transformed ancestor will cause fixed elements to be positioned
+   relative to that ancestor (appears stuck inside the card). */
+body.hero-animate.page-template-page-trust-estate-foundation #contact .cards > .card {
+  transform: none !important;
+}
+
+body.hero-animate.page-template-page-trust-estate-foundation #contact:not(.in-view) .cards > .card {
+  opacity: 0;
+  transition: opacity var(--tef-reveal-dur) var(--tef-reveal-ease);
+}
+
+body.hero-animate.page-template-page-trust-estate-foundation #contact.in-view .cards > .card {
+  opacity: 1;
+}
+
+/* Stagger cards for nicer cadence */
+
+/* Ensure the What We Do cards fade smoothly even when already in view on load. */
+body.hero-animate.page-template-page-trust-estate-foundation #services .card {
+  opacity: 0;
+  transform: translateY(var(--tef-reveal-y));
+}
+
+body.hero-animate.page-template-page-trust-estate-foundation #services.in-view .card {
+  animation: tef-fade-up 700ms var(--tef-reveal-ease) both;
+}
+
+body.hero-animate.page-template-page-trust-estate-foundation #services.in-view .card:nth-child(1) {
+  animation-delay: 120ms;
+}
+body.hero-animate.page-template-page-trust-estate-foundation #services.in-view .card:nth-child(2) {
+  animation-delay: 220ms;
+}
+body.hero-animate.page-template-page-trust-estate-foundation #services.in-view .card:nth-child(3) {
+  animation-delay: 320ms;
+}
+body.hero-animate.page-template-page-trust-estate-foundation #services.in-view .card:nth-child(4) {
+  animation-delay: 420ms;
+}
+body.hero-animate.page-template-page-trust-estate-foundation #services.in-view .card:nth-child(5) {
+  animation-delay: 520ms;
+}
+body.hero-animate.page-template-page-trust-estate-foundation #services.in-view .card:nth-child(6) {
+  animation-delay: 620ms;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) .section-header,
+  body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) h2,
+  body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) h3,
+  body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) p,
+  body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) .link,
+  body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) .cards > .card,
+  body.hero-animate.page-template-page-trust-estate-foundation .content-module:not(.in-view):not(.tef-panel) .splide {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  body.hero-animate.page-template-page-trust-estate-foundation #services .card {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+
+  body.hero-animate.page-template-page-trust-estate-foundation #contact .cards > .card {
+    opacity: 1;
+    transform: none !important;
+    transition: none;
+  }
+}
+
+.content-image-single-row.theme-light h1,
+.content-image-single-row.theme-light h2,
+.content-image-single-row.theme-light h3,
+.content-image-single-row.theme-light h4,
+.content-image-single-row.theme-light p,
+.content-image-single-row.theme-light a,
+.content-image-single-row.theme-light strong,
+.content-image-single-row.theme-light li {
+  color: #0C294C;
+}
+
+.content-image-single-row.theme-light .link a {
+  color: #0C294C;
+}
+
+.content-image-single-row.theme-light {
+  position: relative;
+}
+
+.content-image-single-row.theme-light::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.content-image-single-row.theme-light > div {
+  position: relative;
+  z-index: 2;
+}
+
+/* Collapsible service detail panels */
+.tef-panel {
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: max-height 650ms ease, opacity 350ms ease, transform 350ms ease;
+}
+
+.tef-panel--collapsed {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.tef-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.tef-panel.theme-dark::before {
+  background: rgba(13, 41, 76, 0.65);
+}
+
+.tef-panel.theme-light::before {
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.tef-panel > div {
+  position: relative;
+  z-index: 2;
+}
+
+.tef-panel.is-open {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Make service cards feel interactive for expand */
+.cards-page-links a.tef-service-card {
+  cursor: pointer;
+}
+
+/* Trust, Estate & Foundation contact (bio-cards layout) */
+.tef-contact .cards {
+  margin-top: 30px;
+}
+
+@media (min-width: 768px) {
+  .tef-contact .card {
+    flex: 0 1 50%;
+    max-width: 50%;
+  }
+}
+
+.tef-contact .bio-modal h2 {
+  font-size: 34px;
+  line-height: 1.05;
+  padding-bottom: 22px;
+}
+
+@media (min-width: 768px) {
+  .tef-contact .bio-modal h2 {
+    font-size: 46px;
+  }
+}
+
+.tef-contact .bio-modal h2:after {
+  width: 80px;
+}
+
+.tef-contact .bio-modal .tef-bio-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin: -10px 0 24px;
+  letter-spacing: 0.08rem;
+}
+
+.tef-contact .bio-modal .tef-bio-meta__link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.tef-contact .bio-modal .tef-bio-meta__link:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  height: 1px;
+  width: 0;
+  background: #45A6DC;
+  transition: width 0.2s ease;
+}
+
+.tef-contact .bio-modal .tef-bio-meta__link:hover:after {
+  width: 100%;
+}
+
+/* Ensure scroll-reveal rules never hide modal contents */
+body.hero-animate.page-template-page-trust-estate-foundation .tef-contact .bio-modal,
+body.hero-animate.page-template-page-trust-estate-foundation .tef-contact .bio-modal * {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+body.hero-animate.page-template-page-trust-estate-foundation .tef-contact .bio-modal * {
+  transition: none !important;
+}
+
+/* Trust, Estate & Foundation insights carousel */
+.tef-insights-carousel .splide {
+  margin-top: 60px;
+}
+
+.tef-insights-carousel .splide__track {
+  overflow: hidden;
+}
+
+.tef-insights-carousel .splide__list {
+  align-items: stretch;
+}
+
+.tef-insights-carousel .splide__slide {
+  height: auto;
+}
+
+/* Ensure slide gaps blend with the section background (white). */
+.tef-insights-carousel .splide__track,
+.tef-insights-carousel .splide__list {
+  background: transparent;
+}
+
+/* Override cards-page-links grid sizing inside Splide */
+.tef-insights-carousel .splide__slide .card {
+  flex: none;
+  max-width: none;
+  width: 100%;
+  padding: 0;
+  min-height: 540px;
+  height: 100%;
+}
+
+.tef-insights-carousel .splide__arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 2px solid #45A6DC;
+  opacity: 0.95;
+}
+
+.tef-insights-carousel .splide__arrow svg {
+  fill: #0C294C;
+}
+
+.tef-insights-carousel .splide__arrow--prev {
+  left: -22px;
+}
+
+.tef-insights-carousel .splide__arrow--next {
+  right: -22px;
+}
+
+@media (max-width: 767px) {
+  .tef-insights-carousel .splide__arrow--prev {
+    left: 6px;
+  }
+  .tef-insights-carousel .splide__arrow--next {
+    right: 6px;
+  }
+}
+
+/* Why A&M Trust (two-column list, staggered in-view animation) */
+.why-am-trust-animated {
+  background-color: #F0F0F0;
+  padding: 80px 0;
+}
+
+.why-am-trust-animated .why-am-trust-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px 60px;
+}
+
+.why-am-trust-animated .why-am-trust-grid .text-block {
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .why-am-trust-animated .why-am-trust-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.why-am-trust-animated .text-block {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+.why-am-trust-animated .text-block .short-border {
+  height: 1px;
+  width: 0;
+  transition: width 0.6s ease;
+}
+
+.why-am-trust-animated.in-view .text-block {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.why-am-trust-animated.in-view .text-block .short-border {
+  width: 85px;
+}
+
+.why-am-trust-animated.in-view .text-block--1,
+.why-am-trust-animated.in-view .text-block--1 .short-border {
+  transition-delay: 0.6s;
+}
+
+.why-am-trust-animated.in-view .text-block--2,
+.why-am-trust-animated.in-view .text-block--2 .short-border {
+  transition-delay: 1.2s;
+}
+
+.why-am-trust-animated.in-view .text-block--3,
+.why-am-trust-animated.in-view .text-block--3 .short-border {
+  transition-delay: 1.8s;
+}
+
+.why-am-trust-animated.in-view .text-block--4,
+.why-am-trust-animated.in-view .text-block--4 .short-border {
+  transition-delay: 2.4s;
+}
+
+.why-am-trust-animated.in-view .text-block--5,
+.why-am-trust-animated.in-view .text-block--5 .short-border {
+  transition-delay: 3.0s;
+}
+
+.why-am-trust-animated.in-view .text-block--6,
+.why-am-trust-animated.in-view .text-block--6 .short-border {
+  transition-delay: 3.6s;
+}
+
+section#insights h2,#services h2 {
+    font-size: 34px !important;
+}

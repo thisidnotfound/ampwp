@@ -1,0 +1,75 @@
+.page {
+    &-news-insights {
+        .hero .eyebrow {
+            display: none;
+        }
+
+        main {
+            margin-top: 77px;
+
+            @media screen and (min-width: $s-tablet) {
+                margin-top: 130px;
+            }
+
+            @media screen and (min-width: $max-width) {
+                margin-top: 210px;
+            }
+        }
+
+    }
+
+    &-our-team {
+        .hero {
+            .eyebrow {
+                display: none;
+            }
+
+            .wysiwyg {
+                max-width: 540px;
+
+            }
+        }
+    }
+
+    &-our-approach {
+        .hero .wysiwyg {
+            max-width: 640px;
+
+        }
+    }
+
+    &-wealth-planning {
+        .hero .wysiwyg {
+            max-width: 560px;
+
+        }
+    }
+
+    &-investment-management {
+        .hero .wysiwyg {
+            max-width: 670px;
+
+        }
+    }
+
+    &-tax-advisory {
+        .hero .wysiwyg {
+            max-width: 760px;
+
+        }
+    }
+
+    &-individuals-families {
+        .hero .wysiwyg {
+            max-width: 625px;
+
+        }
+    }
+
+    &-professional-advisors {
+        .hero .wysiwyg {
+            max-width: 710px;
+
+        }
+    }
+}

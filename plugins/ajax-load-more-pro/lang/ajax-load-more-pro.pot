@@ -1,0 +1,92 @@
+# Copyright (C) 2025 Darren Cooney
+# This file is distributed under the GPL.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ajax Load More: Pro 1.4.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ajax-load-more-pro\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-10-21T13:40:29+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: ajax-load-more-pro\n"
+
+#. Plugin Name of the plugin
+#: ajax-load-more-pro.php
+msgid "Ajax Load More: Pro"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ajax-load-more-pro.php
+msgid "https://connekthq.com/plugins/ajax-load-more/pro/"
+msgstr ""
+
+#. Description of the plugin
+#: ajax-load-more-pro.php
+msgid "All the add-ons for Ajax Load More in a single installation."
+msgstr ""
+
+#. Author of the plugin
+#: ajax-load-more-pro.php
+msgid "Darren Cooney"
+msgstr ""
+
+#. Author URI of the plugin
+#: ajax-load-more-pro.php
+msgid "https://connekthq.com"
+msgstr ""
+
+#: admin/views/pro.php:21
+msgid "Add-ons"
+msgstr ""
+
+#: admin/views/pro.php:22
+msgid "Toggle the activation status of Ajax Load More add-ons below"
+msgstr ""
+
+#: admin/views/pro.php:25
+msgid "of"
+msgstr ""
+
+#: admin/views/pro.php:25
+msgid "activated"
+msgstr ""
+
+#: admin/views/pro.php:57
+msgid "Add-on not installed"
+msgstr ""
+
+#: admin/views/pro.php:64
+msgid "Toggle activation"
+msgstr ""
+
+#: admin/views/pro.php:81
+msgid "Add-on Not Installed"
+msgstr ""
+
+#: admin/views/pro.php:82
+msgid "You need to update ALM Pro or renew your subscription to access this add-on."
+msgstr ""
+
+#: admin/views/pro.php:92
+msgid "Activated"
+msgstr ""
+
+#: admin/views/pro.php:95
+msgid "Deactivated"
+msgstr ""
+
+#: ajax-load-more-pro.php:131
+msgid "Error - Unable to verify nonce."
+msgstr ""
+
+#: ajax-load-more-pro.php:146
+msgid "Add-on status updated"
+msgstr ""
+
+#: ajax-load-more-pro.php:155
+msgid "Add-on status NOT updated"
+msgstr ""
